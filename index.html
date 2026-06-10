@@ -1,0 +1,2115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>採用情報 | 医療法人ワールデント</title>
+  <meta name="description" content="医療法人ワールデントのスタッフ採用情報。歯科医師・歯科衛生士・医院運営アシスタント（受付・助手）を積極採用中。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    /* ===== Variables ===== */
+    :root {
+      --primary:       #6BBEDB;
+      --primary-dark:  #3F9DBD;
+      --primary-deeper:#2A7A96;
+      --primary-light: #EAF8FC;
+      --accent:        #F0A07A;
+      --accent-light:  #FEF2E8;
+      --text-dark:     #2F4A52;
+      --text-mid:      #5F757C;
+      --text-light:    #8AADBC;
+      --bg-warm:       #FFFFFF;
+      --bg-section:    #F5FBFD;
+      --white:         #FFFFFF;
+      --border:        #C4E5EF;
+      --shadow-s:      0 1px 8px rgba(63,157,189,.07);
+      --shadow-m:      0 3px 20px rgba(63,157,189,.10);
+      --shadow-l:      0 8px 36px rgba(0,0,0,.08);
+      --radius:        0px;
+      --radius-lg:     0px;
+      --serif:         'Noto Serif JP', serif;
+      --sans:          'Noto Sans JP', sans-serif;
+    }
+
+    /* ===== Reset ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { font-family: var(--sans); color: var(--text-dark); background: var(--bg-warm); line-height: 1.85; -webkit-font-smoothing: antialiased; }
+    img  { max-width: 100%; height: auto; display: block; }
+    a    { color: inherit; text-decoration: none; }
+    ul   { list-style: none; }
+
+    /* ===== Layout ===== */
+    .container  { max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+    .section    { padding: 100px 0; }
+    .section--alt  { background: var(--bg-section); }
+    .section--mint { background: var(--primary-light); }
+
+    /* ===== Typography ===== */
+    .label       { display: inline-block; font-size: 11px; letter-spacing: .24em; font-weight: 500; color: var(--primary); text-transform: uppercase; margin-bottom: 14px; }
+    .h2          { font-family: var(--serif); font-size: clamp(26px,3.8vw,40px); line-height: 1.45; color: var(--primary-dark); margin-bottom: 18px; }
+    .message__signature { font-family: var(--serif); font-size: 17px; color: var(--text-dark); margin-top: 36px; padding-top: 24px; border-top: 1px solid var(--border); text-align: right; letter-spacing: .06em; }
+    .lead        { font-size: 16px; color: var(--text-mid); line-height: 2.1; max-width: 660px; }
+    .text-center { text-align: center; }
+    .text-center .lead { margin: 0 auto; }
+    .section-hd        { margin-bottom: 60px; }
+    .section-hd::after { content: ''; display: block; width: 36px; height: 3px; background: var(--primary); margin-top: 18px; }
+    .text-center.section-hd::after { margin-left: auto; margin-right: auto; }
+
+    /* ===== Buttons ===== */
+    .btn               { display: inline-flex; align-items: center; gap: 8px; padding: 15px 36px; font-size: 15px; font-weight: 500; cursor: pointer; border: none; transition: all .25s ease; font-family: var(--sans); border-radius: 0; }
+    .btn--primary      { background: var(--primary); color: #fff; }
+    .btn--primary:hover{ background: var(--primary-dark); transform: translateY(-2px); }
+    .btn--outline      { background: #fff; color: var(--primary); border: 2px solid var(--primary); }
+    .btn--outline:hover{ background: var(--primary-light); transform: translateY(-2px); }
+    .btn--outline-dark { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+    .btn--outline-dark:hover { background: var(--primary); color: #fff; }
+    .btn--visit        { background: #F4A281; color: #fff; }
+    .btn--visit:hover  { background: #DF8A68; transform: translateY(-2px); }
+    .btn--visit-outline{ background: transparent; color: #F4A281; border: 2px solid #F4A281; }
+    .btn--visit-outline:hover { background: #F4A281; color: #fff; transform: translateY(-2px); }
+
+    /* ===== HEADER ===== */
+    .header { position: fixed; top: 0; left: 0; right: 0; z-index: 200; background: rgba(255,255,255,.97); backdrop-filter: blur(14px); border-bottom: 2px solid var(--primary-light); transition: box-shadow .3s; }
+    .header.scrolled { box-shadow: 0 2px 20px rgba(63,157,189,.10); }
+    .header__inner { display: flex; align-items: center; justify-content: space-between; height: 68px; max-width: 1100px; margin: 0 auto; padding: 0 28px; }
+    .header__logo-name { font-family: var(--serif); font-size: 19px; color: var(--primary-dark); font-weight: 700; line-height: 1.15; }
+    .header__logo-sub  { font-size: 10px; color: var(--text-light); letter-spacing: .06em; margin-top: 2px; }
+    .header__nav { display: flex; align-items: center; gap: 28px; }
+    .header__nav a { font-size: 14px; color: var(--text-mid); transition: color .2s; }
+    .header__nav a:hover { color: var(--primary); }
+    .header__cta { background: var(--primary); color: #fff !important; padding: 10px 24px; font-size: 13px !important; font-weight: 500 !important; transition: background .2s !important; border-radius: 0; }
+    .header__cta:hover { background: var(--primary-dark) !important; }
+    .header__visit { background: #F4A281; color: #fff !important; padding: 10px 24px; font-size: 13px !important; font-weight: 500 !important; transition: background .2s !important; border-radius: 0; white-space: nowrap; }
+    .header__visit:hover { background: #DF8A68 !important; }
+    .header__burger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 6px; }
+    .header__burger span { width: 24px; height: 2px; background: var(--text-dark); transition: .3s; }
+    .mobile-nav { display: none; position: fixed; inset: 68px 0 0; background: rgba(255,255,255,.99); z-index: 190; flex-direction: column; align-items: center; justify-content: center; gap: 32px; }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a { font-family: var(--serif); font-size: 20px; color: var(--text-dark); }
+
+    /* ===== HERO ===== */
+    .hero { position: relative; min-height: 100vh; display: flex; align-items: center; padding-top: 68px; overflow: hidden; background: var(--primary-light); }
+    .hero__slideshow { position: absolute; inset: 0; z-index: 0; }
+    .hero__slide     { position: absolute; inset: 0; background-size: cover; background-position: center; opacity: 0; transform: scale(1.06); animation: heroFade 21s infinite ease-in-out; }
+    .hero__slide:nth-child(1) { animation-delay: 0s; }
+    .hero__slide:nth-child(2) { animation-delay: 7s; }
+    .hero__slide:nth-child(3) { animation-delay: 14s; }
+    @keyframes heroFade {
+      0%  { opacity: 0; transform: scale(1.06); }
+      8%  { opacity: 1; transform: scale(1.03); }
+      40% { opacity: 1; transform: scale(1.00); }
+      48% { opacity: 0; transform: scale(1.00); }
+      100%{ opacity: 0; transform: scale(1.06); }
+    }
+    .hero__overlay {
+      position: absolute; inset: 0; z-index: 1;
+      background:
+        linear-gradient(105deg, rgba(255,255,255,.93) 0%, rgba(234,248,252,.82) 28%, rgba(214,242,252,.50) 52%, rgba(255,255,255,.04) 100%),
+        linear-gradient(to top, rgba(214,242,252,.40) 0%, transparent 28%);
+    }
+    .hero__inner   { position: relative; z-index: 2; max-width: 1100px; margin: 0 auto; padding: 110px 28px 90px; width: 100%; min-height: calc(100vh - 68px); display: flex; flex-direction: column; justify-content: center; }
+    .hero__content { max-width: 580px; }
+    .hero__badge { display: inline-flex; align-items: center; gap: 9px; background: rgba(107,190,219,.08); border: 1px solid rgba(107,190,219,.28); padding: 7px 18px; font-size: 12px; color: var(--primary-dark); margin-bottom: 32px; letter-spacing: .04em; }
+    .hero__badge-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); flex-shrink: 0; animation: bdot 2s infinite; }
+    @keyframes bdot { 0%,100%{ opacity:1; transform:scale(1);} 50%{ opacity:.4; transform:scale(1.5);} }
+    .hero__copy    { font-family: var(--serif); font-size: clamp(28px,4.2vw,56px); line-height: 1.55; color: var(--text-dark); margin-bottom: 28px; }
+    .hero__copy em { font-style: normal; color: var(--primary-dark); }
+    .hero__sub     { font-size: 16px; color: var(--text-mid); line-height: 2.2; margin-bottom: 44px; max-width: 540px; }
+    .hero__actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero__actions .btn { flex: 1; justify-content: center; min-width: 160px; }
+    .hero__scroll      { position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 8px; color: var(--text-light); font-size: 10px; letter-spacing: .18em; text-transform: uppercase; z-index: 2; }
+    .hero__scroll-line { width: 1px; height: 44px; background: linear-gradient(to bottom, var(--primary), transparent); animation: sline 2s infinite; }
+    @keyframes sline { 0%{transform:scaleY(0);transform-origin:top} 50%{transform:scaleY(1);transform-origin:top} 51%{transform:scaleY(1);transform-origin:bottom} 100%{transform:scaleY(0);transform-origin:bottom} }
+
+    /* ===== NEWS ===== */
+    .news { background: #fff; border-bottom: 1px solid var(--border); padding: 20px 0; }
+    .news__inner { display: flex; align-items: flex-start; gap: 24px; }
+    .news__tag   { background: var(--primary-dark); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 14px; white-space: nowrap; flex-shrink: 0; margin-top: 2px; }
+    .news__list  { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+    .news__item  { display: flex; align-items: baseline; gap: 16px; font-size: 13px; color: var(--text-mid); }
+    .news__date  { font-size: 12px; color: var(--text-light); white-space: nowrap; flex-shrink: 0; letter-spacing: .04em; }
+    .news__badge { display: inline-block; font-size: 10px; font-weight: 700; padding: 2px 8px; background: #EAF8FC; color: var(--primary-dark); border: 1px solid var(--primary); margin-right: 6px; vertical-align: middle; }
+    .news__badge--new    { background: #F4A281; color: #fff; border-color: #F4A281; animation: newbadge 1.8s ease-in-out infinite; }
+    .news__badge--update { background: #C6E8F8; color: #1A6A96; border-color: #8ACEED; }
+    .news__badge--added  { background: #C8F0DC; color: #1A7A52; border-color: #88DAAE; }
+    @keyframes newbadge { 0%,100%{ opacity:1; } 50%{ opacity:.55; } }
+    .news__body  { flex: 1; min-width: 0; }
+    .news__list a { color: var(--primary-dark); border-bottom: 1px solid rgba(107,190,219,.30); transition: color .2s; }
+    .news__list a:hover { color: var(--primary); }
+    .news__more  { display: none; margin-top: 12px; background: var(--primary-light); border: 1.5px solid var(--primary); color: var(--primary-dark); font-size: 11.5px; font-weight: 500; padding: 6px 20px; cursor: pointer; font-family: var(--sans); letter-spacing: .06em; transition: background .2s, color .2s; }
+    .news__more:hover { background: var(--primary); color: #fff; }
+    @media (max-width: 640px) {
+      .news__inner { flex-direction: column; gap: 12px; }
+      .news__item  { flex-direction: column; gap: 2px; }
+      .news__more  { font-size: 12.5px; padding: 9px 18px; width: 100%; text-align: center; margin-top: 14px; }
+    }
+
+    /* ===== NOTICE BAR ===== */
+    .notice { background: var(--primary-light); border-top: 1px solid rgba(107,190,219,.22); border-bottom: 1px solid rgba(107,190,219,.22); padding: 13px 0; }
+    .notice__inner { display: flex; align-items: center; gap: 20px; overflow: hidden; }
+    .notice__tag   { background: var(--primary); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 14px; white-space: nowrap; }
+    .notice__items { display: flex; gap: 36px; overflow-x: auto; }
+    .notice__item  { font-size: 13px; color: var(--text-mid); display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+    .notice__dot   { width: 5px; height: 5px; border-radius: 50%; background: var(--primary); flex-shrink: 0; }
+
+    /* ===== MESSAGE ===== */
+    .message__inner { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .message__photo { overflow: hidden; aspect-ratio: 4/5; box-shadow: var(--shadow-l); }
+    .message__photo img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+    .message__text .msg-hook { font-family: var(--serif); font-size: 20px; line-height: 1.85; color: var(--primary-dark); border-left: 4px solid var(--primary); padding: 12px 0 12px 24px; margin: 28px 0 32px; background: var(--primary-light); }
+    .message__text p { color: var(--text-mid); line-height: 2.15; margin-bottom: 20px; font-size: 15px; }
+
+    /* ===== ATMOSPHERE 2×2 ===== */
+    .atmo-grid  { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 56px; background: var(--border); }
+    .atmo-item  { position: relative; aspect-ratio: 4/3; overflow: hidden; cursor: pointer; }
+
+    /* 通常状態：白半透明オーバーレイ → ホバーで消える */
+    .atmo-item::before {
+      content: ''; position: absolute; inset: 0; z-index: 1;
+      background: rgba(255,255,255,.28);
+      transition: opacity .42s ease; pointer-events: none;
+    }
+    .atmo-item:hover::before { opacity: 0; }
+
+    /* 画像：通常はやわらか → ホバーでくっきり */
+    .atmo-item img {
+      width: 100%; height: 100%; object-fit: cover;
+      filter: brightness(1.10) saturate(.75);
+      transition: transform .45s ease, filter .42s ease;
+    }
+    .atmo-item:hover img { transform: scale(1.05); filter: brightness(1.0) saturate(1.0); }
+
+    /* テキスト：通常は少し淡く → ホバーではっきり */
+    .atmo-item__text {
+      position: absolute; inset: 0; z-index: 2;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: flex-end;
+      padding: 24px 24px 30px; text-align: center;
+      background: linear-gradient(to top, rgba(0,0,0,.55) 0%, transparent 55%);
+      opacity: .55; transition: opacity .42s ease;
+    }
+    .atmo-item:hover .atmo-item__text { opacity: 1; }
+
+    .atmo-item__title { color: #fff; font-family: var(--serif); font-size: 32px; margin-bottom: 10px; text-shadow: 0 2px 12px rgba(0,0,0,.65); }
+    .atmo-item__desc  { color: rgba(255,255,255,.92); font-size: 15px; line-height: 1.85; text-shadow: 0 1px 8px rgba(0,0,0,.55); }
+
+    /* タッチデバイス：常にくっきり表示 */
+    @media (hover: none) {
+      .atmo-item::before { opacity: 0; }
+      .atmo-item img { filter: brightness(1.05) saturate(1.0); }
+      .atmo-item__text { opacity: 1; }
+    }
+
+    /* ===== WHY ===== */
+    .why-s__grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 2px; margin-top: 56px; background: var(--border); }
+    .why-s__card { background: #fff; padding: 44px 24px 40px; text-align: center; transition: background .25s; }
+    .why-s__card:hover { background: var(--bg-section); }
+    .why-s__icon { width: 68px; height: 68px; border-radius: 50%; background: var(--primary-light); display: flex; align-items: center; justify-content: center; margin: 0 auto 22px; font-size: 28px; transition: background .25s; }
+    .why-s__card:hover .why-s__icon { background: var(--primary); }
+    .why-s__title { font-family: var(--serif); font-size: 18px; color: var(--text-dark); margin-bottom: 12px; }
+    .why-s__desc  { font-size: 14px; color: var(--text-mid); line-height: 1.9; }
+
+    /* ===== CORP SECTION ===== */
+    .corp-section { background: var(--bg-section); padding: 100px 0; }
+    .corp-intro   { background: #fff; padding: 40px 48px; border-left: 4px solid var(--primary); margin-top: 48px; display: flex; align-items: center; gap: 40px; box-shadow: var(--shadow-s); }
+    .corp-intro__mark { font-family: var(--serif); font-size: 28px; color: var(--primary); font-weight: 700; line-height: 1; flex-shrink: 0; letter-spacing: .04em; text-shadow: 0 1px 6px rgba(107,190,219,.30); }
+    .corp-intro__text { font-size: 15px; color: var(--text-mid); line-height: 2.1; }
+    .corp-grid    { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-top: 2px; background: var(--border); }
+    .corp-card    { background: #fff; overflow: hidden; transition: box-shadow .25s; }
+    .corp-card:hover { box-shadow: var(--shadow-m); }
+    .corp-card__photo { width: 100%; aspect-ratio: 16/9; overflow: hidden; }
+    .corp-card__photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+    .corp-card:hover .corp-card__photo img { transform: scale(1.03); }
+    .corp-card__body  { padding: 28px 32px 36px; }
+    .corp-card__num   { font-size: 11px; color: var(--primary); letter-spacing: .14em; text-transform: uppercase; margin-bottom: 8px; font-weight: 600; }
+    .corp-card__name  { font-family: var(--serif); font-size: 21px; color: var(--text-dark); margin-bottom: 12px; }
+    .corp-card__desc  { font-size: 14px; color: var(--text-mid); line-height: 2; margin-bottom: 20px; }
+    .corp-card__link  { display: inline-flex; align-items: center; gap: 6px; color: var(--primary); font-size: 13px; font-weight: 500; padding-bottom: 2px; border-bottom: 1px solid var(--primary); transition: gap .2s; }
+    .corp-card__link:hover { gap: 10px; }
+
+    /* ===== JOBS ===== */
+    .jobs__tabs { display: flex; gap: 0; background: var(--border); margin: 48px auto 0; width: fit-content; }
+    .tab-btn    { padding: 13px 44px; font-size: 15px; font-weight: 500; cursor: pointer; border: none; font-family: var(--sans); color: var(--primary); background: #fff; transition: all .25s; }
+    .tab-btn + .tab-btn { border-left: 1px solid var(--border); }
+    .tab-btn.active { background: var(--primary); color: #fff; }
+    .tab-panel        { display: none; margin-top: 2px; }
+    .tab-panel.active { display: block; }
+    .job__header     { background: #fff; display: grid; grid-template-columns: 1fr 1fr; margin-bottom: 2px; min-height: 380px; box-shadow: var(--shadow-s); }
+    .job__photo      { overflow: hidden; }
+    .job__photo img  { width: 100%; height: 100%; object-fit: cover; }
+    .job__header-body{ padding: 48px; display: flex; flex-direction: column; justify-content: center; }
+    .job__title      { font-family: var(--serif); font-size: 28px; color: var(--primary-dark); margin-bottom: 14px; }
+    .job__desc       { font-size: 15px; color: var(--text-mid); line-height: 2.1; margin-bottom: 28px; }
+    .job__highlights { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--border); }
+    .job__hl         { background: var(--primary-light); padding: 18px 12px; text-align: center; }
+    .job__hl-val     { font-family: var(--serif); font-size: 19px; color: var(--primary-dark); font-weight: 700; line-height: 1.3; }
+    .job__hl-lbl     { font-size: 11px; color: var(--text-mid); margin-top: 5px; }
+    .job__duties     { background: #fff; padding: 40px; box-shadow: var(--shadow-s); }
+    .job__duties-h   { font-family: var(--serif); font-size: 20px; color: var(--text-dark); margin-bottom: 24px; padding-bottom: 16px; border-bottom: 2px solid var(--primary-light); }
+    .job__duties-g   { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .job__duty       { display: flex; align-items: flex-start; gap: 12px; font-size: 15px; color: var(--text-mid); }
+    .job__duty-ico   { width: 20px; height: 20px; background: var(--primary); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 10px; flex-shrink: 0; margin-top: 4px; }
+
+
+    /* ===== REQUIREMENTS ===== */
+    .req__btns { display: flex; margin-top: 52px; border: 2px solid var(--primary); width: fit-content; margin-left: auto; margin-right: auto; }
+    .req__toggle { padding: 16px 48px; font-size: 15px; font-weight: 500; cursor: pointer; border: none; background: #fff; color: var(--primary); font-family: var(--sans); transition: all .25s; }
+    .req__toggle + .req__toggle { border-left: 1px solid var(--primary); }
+    .req__toggle.active { background: var(--primary); color: #fff; }
+    .req__panel        { display: none; margin-top: 40px; }
+    .req__panel.active { display: block; }
+    .req__table        { width: 100%; border-collapse: collapse; background: #fff; box-shadow: var(--shadow-s); }
+    .req__table tr     { border-bottom: 1px solid var(--border); }
+    .req__table tr:last-child { border-bottom: none; }
+    .req__table th     { width: 160px; background: var(--primary-light); padding: 18px 22px; text-align: left; font-size: 14px; font-weight: 500; color: var(--primary-dark); vertical-align: top; }
+    .req__table td     { padding: 18px 24px; font-size: 15px; color: var(--text-mid); line-height: 1.95; }
+    .req__table td strong { color: var(--text-dark); font-weight: 600; }
+    .req__note         { margin-top: 16px; padding: 16px 22px; background: var(--accent-light); font-size: 14px; color: var(--text-mid); border-left: 4px solid var(--accent); line-height: 1.9; }
+
+    /* ===== 勤務地ヘッダー ===== */
+    .req-clinic-hd { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; background: var(--border); margin-bottom: 2px; }
+    .req-clinic-hd__item { padding: 24px 32px; text-align: center; background: var(--primary-light); }
+    .req-clinic-hd__num  { font-size: 11px; color: var(--primary); font-weight: 600; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+    .req-clinic-hd__name { font-family: var(--serif); font-size: 18px; color: var(--text-dark); }
+    .req-clinic-common   { font-size: 13px; color: var(--text-light); text-align: center; padding: 10px 0 10px; background: #fff; margin-bottom: 2px; }
+
+    /* ===== 見学CTA ===== */
+    .req-visit { background: #fff; padding: 48px; margin-top: 40px; text-align: center; border-top: 3px solid var(--primary); box-shadow: var(--shadow-s); }
+    .req-visit__title { font-family: var(--serif); font-size: 22px; color: var(--primary-dark); margin-bottom: 14px; }
+    .req-visit__points { display: flex; justify-content: center; gap: 36px; margin: 0 0 28px; flex-wrap: wrap; }
+    .req-visit__point { font-size: 15px; color: var(--text-mid); display: flex; align-items: center; gap: 8px; }
+    .req-visit__point::before { content: '✓'; color: var(--primary); font-weight: 700; }
+
+    /* ===== INSTAGRAM ===== */
+    .insta { background: #fafafa; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 100px 0; }
+    .insta__follow { display: flex; justify-content: center; margin-top: 48px; }
+    .insta-btn { display: inline-flex; align-items: center; gap: 10px; background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); color: #fff; padding: 15px 40px; font-size: 15px; font-weight: 500; font-family: var(--sans); transition: opacity .25s, transform .25s; border: none; cursor: pointer; border-radius: 0; }
+    .insta-btn:hover { opacity: .88; transform: translateY(-2px); }
+    .insta-btn svg { width: 20px; height: 20px; fill: #fff; flex-shrink: 0; }
+    .insta-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 56px; }
+    .insta-card { background: #fff; border: 1px solid #dbdbdb; overflow: hidden; transition: box-shadow .25s; }
+    .insta-card:hover { box-shadow: var(--shadow-m); }
+    .insta-card__header { display: flex; align-items: center; gap: 10px; padding: 11px 14px; border-bottom: 1px solid #f2f2f2; }
+    .insta-card__avatar { width: 32px; height: 32px; border-radius: 50%; padding: 2px; background: linear-gradient(45deg, #f09433, #dc2743, #bc1888); flex-shrink: 0; }
+    .insta-card__avatar-inner { width: 100%; height: 100%; border-radius: 50%; background: #fff; display: flex; align-items: center; justify-content: center; }
+    .insta-card__avatar-inner img { width: 24px; height: 24px; border-radius: 50%; object-fit: cover; }
+    .insta-card__handle { font-size: 12px; font-weight: 700; color: var(--text-dark); }
+    .insta-card__img { position: relative; aspect-ratio: 1/1; overflow: hidden; }
+    .insta-card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform .45s ease; }
+    .insta-card:hover .insta-card__img img { transform: scale(1.05); }
+    .insta-card__overlay { position: absolute; inset: 0; background: rgba(0,0,0,.38); display: flex; align-items: center; justify-content: center; gap: 32px; opacity: 0; transition: opacity .3s; }
+    .insta-card:hover .insta-card__overlay { opacity: 1; }
+    .insta-card__stat { color: #fff; font-size: 14px; font-weight: 700; display: flex; align-items: center; gap: 7px; }
+    .insta-card__stat svg { width: 20px; height: 20px; fill: #fff; }
+    .insta-card__body { padding: 13px 14px 16px; }
+    .insta-card__caption { font-size: 13px; color: var(--text-dark); line-height: 1.75; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .insta-card__tags { margin-top: 7px; font-size: 12px; color: #00376b; opacity: .75; }
+    @media (max-width: 900px) { .insta-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 640px) {
+      .insta { padding: 72px 0; }
+      .insta-grid { grid-template-columns: 1fr; gap: 12px; }
+    }
+
+    /* ===== CTA ===== */
+    .cta { position: relative; padding: 120px 0; text-align: center; overflow: hidden; }
+    .cta__bg         { position: absolute; inset: 0; z-index: 0; }
+    .cta__bg img     { width: 100%; height: 100%; object-fit: cover; filter: brightness(1.05); }
+    .cta__bg-overlay { position: absolute; inset: 0; background: linear-gradient(135deg, rgba(255,255,255,.82) 0%, rgba(214,242,252,.78) 100%); }
+    .cta__inner      { position: relative; z-index: 1; }
+    .cta__label      { font-size: 11px; letter-spacing: .24em; color: var(--primary); margin-bottom: 20px; text-transform: uppercase; font-weight: 600; }
+    .cta__title      { font-family: var(--serif); font-size: clamp(26px,3.8vw,44px); color: var(--text-dark); margin-bottom: 24px; line-height: 1.55; }
+    .cta__sub        { font-size: 16px; color: var(--text-mid); line-height: 2.1; margin-bottom: 48px; }
+    .cta__actions    { display: flex; justify-content: center; gap: 14px; flex-wrap: wrap; margin-bottom: 48px; }
+    .cta__divider    { border: none; border-top: 1px solid var(--border); margin: 0 auto 36px; max-width: 500px; }
+    .cta__clinics    { display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; }
+    .cta__clinic     { color: var(--text-mid); font-size: 15px; }
+    .cta__clinic strong { display: block; font-family: var(--serif); font-size: 18px; color: var(--text-dark); margin-bottom: 6px; }
+    .cta__clinic a   { color: var(--primary-dark); font-size: 13px; text-decoration: underline; transition: color .2s; }
+    .cta__clinic a:hover { color: var(--primary); }
+
+    /* ===== FOOTER ===== */
+    .footer { background: #172434; color: rgba(255,255,255,.62); padding: 64px 0 32px; }
+    .footer__top { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 48px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,.09); margin-bottom: 28px; }
+    .footer__brand-name { font-family: var(--serif); font-size: 22px; color: #fff; margin-bottom: 10px; }
+    .footer__brand-sub  { font-size: 13px; color: rgba(255,255,255,.42); line-height: 2.1; }
+    .footer__clinic-photo { width: 100%; aspect-ratio: 16/9; overflow: hidden; margin-bottom: 14px; }
+    .footer__clinic-photo img { width: 100%; height: 100%; object-fit: cover; filter: brightness(.82); transition: filter .3s; }
+    .footer__clinic-photo:hover img { filter: brightness(1); }
+    .footer__clinic-name { font-family: var(--serif); font-size: 16px; color: #fff; margin-bottom: 8px; }
+    .footer__clinic-info { font-size: 13px; line-height: 2; color: rgba(255,255,255,.48); }
+    .footer__clinic-link { display: inline-flex; align-items: center; gap: 5px; color: rgba(107,190,219,.90); font-size: 13px; margin-top: 10px; transition: color .2s; }
+    .footer__clinic-link:hover { color: var(--primary); }
+    .footer__bottom { display: flex; justify-content: space-between; align-items: center; font-size: 12px; color: rgba(255,255,255,.30); flex-wrap: wrap; gap: 12px; }
+    .footer__nav    { display: flex; gap: 22px; }
+    .footer__nav a  { font-size: 12px; color: rgba(255,255,255,.40); transition: color .2s; }
+    .footer__nav a:hover { color: rgba(255,255,255,.80); }
+
+    /* ===== あかつき台 写真補正 ===== */
+    .akatsuki-photo { position: relative; overflow: hidden; }
+    .akatsuki-photo::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; height: 60%;
+      background: linear-gradient(
+        to bottom,
+        rgba(140,200,235,.22) 0%,
+        rgba(140,200,235,.10) 50%,
+        transparent 100%
+      );
+      pointer-events: none;
+      z-index: 1;
+    }
+    .akatsuki-photo img {
+      filter: brightness(1.34) contrast(0.88) saturate(1.10) !important;
+    }
+
+    /* ===== Reveal ===== */
+    .reveal         { opacity: 0; transform: translateY(24px); transition: opacity .60s ease, transform .60s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* ===== Responsive ===== */
+    @media (max-width: 900px) {
+      .header__nav { display: none; }
+      .header__burger { display: flex; }
+      .message__inner { grid-template-columns: 1fr; }
+      .why-s__grid    { grid-template-columns: 1fr 1fr; }
+      .corp-intro     { flex-direction: column; gap: 20px; padding: 28px; }
+      .corp-intro__mark { font-size: 40px; }
+      .corp-grid      { grid-template-columns: 1fr; }
+      .job__header    { grid-template-columns: 1fr; }
+      .job__photo     { aspect-ratio: 16/9; }
+      .job__duties-g  { grid-template-columns: 1fr; }
+      .footer__top    { grid-template-columns: 1fr; }
+      .cta__clinics   { gap: 24px; }
+      .req__btns      { width: 100%; }
+      .req__toggle    { flex: 1; padding: 16px 12px; }
+      .req__table th  { width: 120px; }
+    }
+    @media (max-width: 640px) {
+      .section { padding: 64px 0; }
+      .hero__copy { font-size: 26px; }
+      .hero__sub br { display: none; }
+      .why-s__grid    { grid-template-columns: 1fr 1fr; gap: 1px; }
+      .why-s__card    { padding: 32px 16px 28px; }
+      .atmo-grid      { grid-template-columns: 1fr; }
+      .req__table th  { width: 100px; padding: 14px 12px; font-size: 13px; }
+      .req__table td  { padding: 14px 16px; font-size: 14px; }
+      .footer__bottom { flex-direction: column; align-items: flex-start; }
+    }
+
+    /* ========================================
+       メリハリ強化 CSS（追加分）
+    ======================================== */
+
+    /* 1. ヒーロータイトル */
+    .hero__copy {
+      font-size: clamp(30px, 3.8vw, 48px);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      line-height: 1.5;
+    }
+
+    /* 2. ヒーローコンテンツに白カード感 */
+    .hero__content {
+      background: rgba(255,255,255,.72);
+      backdrop-filter: blur(8px);
+      padding: 44px 48px;
+      border-left: 5px solid var(--primary);
+      box-shadow: 0 18px 60px rgba(0,0,0,.08);
+    }
+
+    /* 3. セクション余白を広げる */
+    .section,
+    .corp-section {
+      padding: 130px 0;
+    }
+
+    /* 4. 見出しに強弱 */
+    .h2 {
+      font-size: clamp(32px, 4.6vw, 52px);
+      letter-spacing: -0.02em;
+    }
+    .section-hd::after {
+      width: 72px;
+      height: 4px;
+    }
+
+    /* 5. 仕事内容カードを強く */
+    .job__header {
+      box-shadow: 0 24px 70px rgba(0,0,0,.10);
+      border-top: 5px solid var(--primary);
+    }
+    .job__title {
+      font-size: 34px;
+    }
+    .job__highlights {
+      gap: 8px;
+      background: transparent;
+    }
+    .job__hl {
+      background: linear-gradient(135deg, #ffffff 0%, var(--primary-light) 100%);
+      border: 1px solid var(--border);
+      padding: 24px 14px;
+    }
+    .job__hl-val {
+      font-size: 22px;
+    }
+
+    /* 6. 歯科医師カードを際立たせる */
+    #jobs-dr .job__title::after {
+      content: "成長・キャリア支援あり";
+      display: inline-block;
+      margin-left: 14px;
+      padding: 5px 12px;
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 500;
+      color: #fff;
+      background: var(--primary-dark);
+      vertical-align: middle;
+    }
+
+    /* 7. 募集要項ボタンを独立スタイルに */
+    .req__btns {
+      gap: 16px;
+      background: transparent;
+      border: none;
+    }
+    .req__toggle {
+      border: 2px solid var(--primary);
+      background: #fff;
+      min-width: 220px;
+    }
+    .req__toggle + .req__toggle {
+      border-left: 2px solid var(--primary);
+    }
+    .req__toggle.active {
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 12px 30px rgba(107,190,219,.22);
+    }
+
+    /* 8. CTAを印象的に */
+    .cta__title {
+      font-size: clamp(34px, 5vw, 58px);
+      font-weight: 700;
+    }
+    .cta__inner {
+      background: rgba(255,255,255,.78);
+      backdrop-filter: blur(8px);
+      padding: 64px 40px;
+      border-top: 5px solid var(--primary);
+      box-shadow: 0 24px 80px rgba(0,0,0,.10);
+    }
+
+    /* 9. スマホ対応 */
+    @media (max-width: 640px) {
+      .hero__content {
+        padding: 30px 24px;
+      }
+      .section,
+      .corp-section {
+        padding: 80px 0;
+      }
+      .req__btns {
+        flex-direction: column;
+        width: 100%;
+      }
+      .req__toggle {
+        width: 100%;
+        min-width: 0;
+      }
+      /* 見学予約ボタン スマホ対応 */
+      .hero__actions {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .hero__actions .btn {
+        flex: none;
+        width: 100%;
+        justify-content: center;
+        min-height: 52px;
+        font-size: 15px;
+      }
+      .cta__actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        max-width: 380px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .cta__actions .btn {
+        width: 100%;
+        justify-content: center;
+        min-height: 54px;
+      }
+      .req-visit .btn {
+        width: 100%;
+        max-width: 380px;
+        justify-content: center;
+        min-height: 52px;
+      }
+    }
+    /* ===== 職種別カラー ===== */
+    :root {
+      --dr-bg:     #EBF5FC;  --dr-mid: #BEE0F5;  --dr-accent: #4A8EC4;  --dr-dark: #1A4F7C;
+      --dh-bg:     #FDE8F2;  --dh-mid: #F5BDD8;  --dh-accent: #C4607A;  --dh-dark: #8A3050;
+      --ra-bg:     #FEF9E5;  --ra-mid: #F5E59A;  --ra-accent: #C49520;  --ra-dark: #7A5C10;
+      --ss-bg:     #EFF6F1;  --ss-mid: #BBDCC0;  --ss-accent: #4A9864;  --ss-dark: #1D6641;
+    }
+    /* タブボタン：職種ごとの色 */
+    .tab-btn.tab-dr { color: var(--dr-accent); }
+    .tab-btn.tab-dh { color: var(--dh-accent); }
+    .tab-btn.tab-ra { color: var(--ra-accent); }
+    .tab-btn.tab-dr.active { background: var(--dr-accent); color: #fff; }
+    .tab-btn.tab-dh.active { background: var(--dh-accent); color: #fff; }
+    .tab-btn.tab-ra.active { background: var(--ra-accent); color: #fff; }
+    /* 歯科医師パネル */
+    #jobs-dr .job__header   { border-top-color: var(--dr-accent); }
+    #jobs-dr .job__hl       { background: linear-gradient(135deg,#fff,var(--dr-bg)); border-color: var(--dr-mid); }
+    #jobs-dr .job__hl-val   { color: var(--dr-dark); }
+    #jobs-dr .label         { color: var(--dr-accent); }
+    #jobs-dr .job__duty-ico { background: var(--dr-accent); }
+    #jobs-dr .job__duties-h { border-bottom-color: var(--dr-mid); }
+    /* 歯科衛生士パネル */
+    #jobs-dh .job__title    { color: var(--dh-accent); }
+    #jobs-dh .job__header   { border-top-color: var(--dh-accent); }
+    #jobs-dh .job__hl       { background: linear-gradient(135deg,#fff,var(--dh-bg)); border-color: var(--dh-mid); }
+    #jobs-dh .job__hl-val   { color: var(--dh-dark); }
+    #jobs-dh .label         { color: var(--dh-accent); }
+    #jobs-dh .job__duty-ico { background: var(--dh-accent); }
+    #jobs-dh .job__duties-h { border-bottom-color: var(--dh-mid); }
+    /* 受付・歯科助手パネル */
+    #jobs-ra .job__title    { color: var(--ra-accent); }
+    #jobs-ra .job__header   { border-top-color: var(--ra-accent); }
+    #jobs-ra .job__hl       { background: linear-gradient(135deg,#fff,var(--ra-bg)); border-color: var(--ra-mid); }
+    #jobs-ra .job__hl-val   { color: var(--ra-dark); }
+    #jobs-ra .label         { color: var(--ra-accent); }
+    #jobs-ra .job__duty-ico { background: var(--ra-accent); }
+    #jobs-ra .job__duties-h { border-bottom-color: var(--ra-mid); }
+    /* 募集要項トグルボタン：職種ごとの色 */
+    .req__toggle.toggle-dr                { border-color: var(--dr-accent); color: var(--dr-accent); }
+    .req__toggle.toggle-dr.active         { background: var(--dr-accent); border-color: var(--dr-accent); color: #fff; box-shadow: 0 12px 30px rgba(74,142,196,.22); }
+    .req__toggle.toggle-dh                { border-color: var(--dh-accent); color: var(--dh-accent); }
+    .req__toggle.toggle-dh.active         { background: var(--dh-accent); border-color: var(--dh-accent); color: #fff; box-shadow: 0 12px 30px rgba(196,96,122,.22); }
+    .req__toggle.toggle-ra                { border-color: var(--ra-accent); color: var(--ra-accent); }
+    .req__toggle.toggle-ra.active         { background: var(--ra-accent); border-color: var(--ra-accent); color: #fff; box-shadow: 0 12px 30px rgba(196,149,32,.22); }
+    /* 募集要項テーブル：職種ごとの色 */
+    #req-dr .req__table th        { background: var(--dr-bg); color: var(--dr-dark); }
+    #req-dr .req-clinic-hd__item  { background: var(--dr-bg); }
+    #req-dr .req-clinic-hd__num   { color: var(--dr-accent); }
+    #req-dr .req-visit            { border-top-color: var(--dr-accent); }
+    #req-dr .req-visit__title     { color: var(--dr-dark); }
+    #req-dr .req-visit__point::before { color: var(--dr-accent); }
+    #req-dr .req__note            { border-left-color: var(--dr-accent); background: var(--dr-bg); }
+    #req-dh .req__table th        { background: var(--dh-bg); color: var(--dh-dark); }
+    #req-dh .req-clinic-hd__item  { background: var(--dh-bg); }
+    #req-dh .req-clinic-hd__num   { color: var(--dh-accent); }
+    #req-dh .req-visit            { border-top-color: var(--dh-accent); }
+    #req-dh .req-visit__title     { color: var(--dh-dark); }
+    #req-dh .req-visit__point::before { color: var(--dh-accent); }
+    #req-dh .req__note            { border-left-color: var(--dh-accent); background: var(--dh-bg); }
+    #req-ra .req__table th        { background: var(--ra-bg); color: var(--ra-dark); }
+    #req-ra .req-clinic-hd__item  { background: var(--ra-bg); }
+    #req-ra .req-clinic-hd__num   { color: var(--ra-accent); }
+    #req-ra .req__note            { border-left-color: var(--ra-accent); background: var(--ra-bg); }
+    /* 医院運営アシスタント（受付・助手）パネル */
+    #jobs-ss .job__title    { color: var(--ss-accent); }
+    #jobs-ss .job__header   { border-top-color: var(--ss-accent); }
+    #jobs-ss .job__hl       { background: linear-gradient(135deg,#fff,var(--ss-bg)); border-color: var(--ss-mid); }
+    #jobs-ss .job__hl-val   { color: var(--ss-dark); }
+    #jobs-ss .label         { color: var(--ss-accent); }
+    #jobs-ss .job__duty-ico { background: var(--ss-accent); }
+    #jobs-ss .job__duties-h { border-bottom-color: var(--ss-mid); }
+    /* 医院運営アシスタント（受付・助手） タブ */
+    .tab-btn.tab-ss { color: var(--ss-accent); }
+    .tab-btn.tab-ss.active { background: var(--ss-accent); color: #fff; }
+    .tab-btn.tab-ss:not(.active):hover { background: var(--ss-bg); color: var(--ss-accent); }
+    /* 医院運営アシスタント（受付・助手） 募集要項トグル */
+    .req__toggle.toggle-ss        { border-color: var(--ss-accent); color: var(--ss-accent); }
+    .req__toggle.toggle-ss.active { background: var(--ss-accent); border-color: var(--ss-accent); color: #fff; box-shadow: 0 12px 30px rgba(74,152,100,.22); }
+    /* 医院運営アシスタント（受付・助手） 募集要項テーブル */
+    #req-ss .req__table th        { background: var(--ss-bg); color: var(--ss-dark); }
+    #req-ss .req-clinic-hd__item  { background: var(--ss-bg); }
+    #req-ss .req-clinic-hd__num   { color: var(--ss-accent); }
+    #req-ss .req__note            { border-left-color: var(--ss-accent); background: var(--ss-bg); }
+    /* 「まずは現場から」ボックス */
+    .job__reason-box     { background: #fff; padding: 32px 40px; margin-top: 2px; box-shadow: var(--shadow-s); border-left: 4px solid var(--border); }
+    .job__reason-box-h   { font-family: var(--serif); font-size: 18px; color: var(--text-dark); margin-bottom: 10px; padding-bottom: 12px; border-bottom: 2px solid var(--border); }
+    .job__reason-box-sub { font-size: 14px; color: var(--text-mid); line-height: 2.0; margin-bottom: 20px; margin-top: 14px; }
+    .job__reason-g       { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .job__reason-item    { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text-mid); line-height: 1.75; }
+    .job__reason-ico     { width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #fff; flex-shrink: 0; margin-top: 3px; }
+    #jobs-ss .job__reason-box   { border-left-color: var(--ss-accent); }
+    #jobs-ss .job__reason-box-h { border-bottom-color: var(--ss-mid); color: var(--ss-dark); }
+    #jobs-ss .job__reason-ico   { background: var(--ss-accent); }
+    @media (max-width: 640px) {
+      .job__reason-box  { padding: 22px 18px; }
+      .job__reason-g    { grid-template-columns: 1fr; gap: 10px; }
+      .job__reason-item { font-size: 13.5px; }
+      .job__reason-box-h { font-size: 16px; }
+      #jobs-ss .job__photo img { object-position: center 20%; }
+    }
+    /* 募集停止バナー */
+    .recruit-stopped { background: #f8f8f8; border: 2px dashed #ddd; padding: 36px 40px; text-align: center; margin: 32px 0; }
+    .recruit-stopped__icon  { font-size: 32px; margin-bottom: 12px; }
+    .recruit-stopped__title { font-family: var(--serif); font-size: 20px; color: #999; margin-bottom: 10px; }
+    .recruit-stopped__desc  { font-size: 14px; color: #aaa; line-height: 1.9; }
+    .recruit-tag-stopped    { display: inline-block; background: #eee; color: #999; font-size: 11px; font-weight: 700; padding: 3px 12px; letter-spacing: .1em; border: 1px solid #ddd; margin-bottom: 18px; }
+    .ra-stopped-banner { background: var(--ra-bg); border: 2px solid var(--ra-mid); padding: 14px 24px; display: flex; align-items: center; gap: 14px; margin-bottom: 2px; flex-wrap: wrap; }
+    .ra-stopped-banner__badge { background: var(--ra-accent); color: #fff; font-size: 11px; font-weight: 700; padding: 4px 13px; white-space: nowrap; letter-spacing: .08em; }
+    .ra-stopped-banner__text  { font-size: 14px; color: var(--ra-dark); }
+    /* ===== 募集要項フレーム完全統一（.req__panel 親で全競合を解消） ===== */
+    /* テーブル外枠 */
+    .req__panel .req__table { width: 100%; border-collapse: collapse; background: #fff; box-shadow: 0 2px 20px rgba(0,0,0,.07); }
+    /* th/td サイズ・余白 */
+    .req__panel .req__table th { width: 160px; padding: 18px 22px; font-size: 14px; font-weight: 500; vertical-align: top; text-align: left; }
+    .req__panel .req__table td { padding: 18px 24px; font-size: 15px; color: var(--text-mid); line-height: 1.95; }
+    .req__panel .req__table td strong { color: var(--text-dark); font-weight: 600; }
+    /* 行ボーダー */
+    .req__panel .req__table tr { border-bottom: 1px solid #e8e8e8; }
+    .req__panel .req__table tr:last-child { border-bottom: none; }
+    /* 勤務地ヘッダー */
+    .req__panel .req-clinic-hd { display: grid; grid-template-columns: 1fr 1fr; gap: 2px; margin-bottom: 2px; }
+    .req__panel .req-clinic-hd__item { padding: 24px 32px; text-align: center; }
+    .req__panel .req-clinic-hd__num  { font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 8px; }
+    .req__panel .req-clinic-hd__name { font-family: var(--serif); font-size: 18px; color: var(--text-dark); }
+    .req__panel .req-clinic-common   { font-size: 13px; text-align: center; padding: 12px 0; background: #fff; margin-bottom: 2px; }
+    /* 注意書き */
+    .req__panel .req__note { margin-top: 16px; padding: 16px 22px; font-size: 14px; line-height: 1.9; border-left-width: 4px; border-left-style: solid; }
+    /* ボタン min-width 短縮（文言が短くなったため） */
+    .req__toggle { min-width: 160px !important; }
+    /* スマホ */
+    @media (max-width: 900px) {
+      .req__panel .req__table th { width: 120px; }
+      .req__toggle { min-width: 120px !important; flex: 1; }
+    }
+    @media (max-width: 640px) {
+      .req__panel .req__table th { width: 90px; padding: 13px 11px; font-size: 12px; }
+      .req__panel .req__table td { padding: 13px 13px; font-size: 13px; }
+      .req__panel .req-clinic-hd__item { padding: 16px 12px; }
+      .req__panel .req-clinic-hd__name { font-size: 15px; }
+      .req__toggle { min-width: 0 !important; }
+    }
+    /* ===== 募集要項フレーム統一 ===== */
+    /* req-clinic-hd のギャップ色を職種別に */
+    #req-dr .req-clinic-hd { background: var(--dr-mid); }
+    #req-dh .req-clinic-hd { background: var(--dh-mid); }
+    #req-ra .req-clinic-hd { background: var(--ra-mid); }
+    #req-ss .req-clinic-hd { background: var(--ss-mid); }
+    /* req__table 行ボーダーを職種別に */
+    #req-dr .req__table tr { border-bottom-color: var(--dr-mid); }
+    #req-dh .req__table tr { border-bottom-color: var(--dh-mid); }
+    #req-ra .req__table tr { border-bottom-color: var(--ra-mid); }
+    #req-ss .req__table tr { border-bottom-color: var(--ss-mid); }
+    /* req__table の box-shadow を全パネルで統一（緑シャドウを中立に） */
+    .req__table { box-shadow: 0 2px 16px rgba(0,0,0,.06); }
+    /* req__note ベース（緑アクセントを除去） */
+    .req__note { background: #f8f8f8; border-left-color: #ccc; color: var(--text-mid); }
+    /* 全体ベース：テーブル罫線をグリーンから切り離す */
+    .req__table tr { border-bottom-color: #eaeaea; }
+    /* 職種別の全罫線 */
+    #req-dr .req__table tr  { border-bottom-color: var(--dr-mid); }
+    #req-dh .req__table tr  { border-bottom-color: var(--dh-mid); }
+    #req-ra .req__table tr  { border-bottom-color: var(--ra-mid); }
+    /* 見学CTAの上ラインはJSで職種別に切替（初期値：水色） */
+    .req-visit { border-top-color: var(--dr-accent); }
+    /* req__panel の上余白・構造を統一 */
+    .req__panel { margin-top: 40px; }
+    /* recruit-stopped と req-clinic-hd の間隔を統一 */
+    #req-ra .recruit-stopped { margin-bottom: 32px; margin-top: 0; }
+    /* req-clinic-common の上下余白を統一 */
+    .req-clinic-common { padding: 12px 0; }
+    /* スマホ: th 幅をコンテンツに合わせる */
+    @media (max-width: 640px) {
+      .req__table th { width: 88px; padding: 14px 12px; font-size: 12px; }
+      .req__table td { padding: 14px 14px; font-size: 13px; }
+      .req-clinic-hd__item { padding: 18px 16px; }
+      .req-clinic-hd__name { font-size: 15px; }
+    }
+    /* タブコンテナ・区切り線：グリーンからニュートラルへ */
+    .jobs__tabs { background: #e8e8e8; }
+    .tab-btn    { color: #888; }
+    .tab-btn + .tab-btn { border-left-color: #e0e0e0; }
+    /* ホバー（非アクティブ時） */
+    .tab-btn.tab-dr:not(.active):hover { background: var(--dr-bg); color: var(--dr-accent); }
+    .tab-btn.tab-dh:not(.active):hover { background: var(--dh-bg); color: var(--dh-accent); }
+    .tab-btn.tab-ra:not(.active):hover { background: var(--ra-bg); color: var(--ra-accent); }
+    /* 募集要項トグルのベース色をリセット（緑を除去） */
+    .req__toggle { border-color: #d8d8d8; color: #999; background: #fafafa; }
+    .req__toggle.active { background: #aaa; border-color: #aaa; color: #fff; }
+    /* 募集要項：ボタン＋パネルエリアを白背景フルブリード */
+    .req__body {
+      background: #fff;
+      border-top: 3px solid var(--primary-light);
+      padding-top: 52px;
+      padding-bottom: 80px;
+      padding-left: 9999px;
+      padding-right: 9999px;
+      margin-left: -9999px;
+      margin-right: -9999px;
+    }
+    .req__body .req__btns { margin-top: 0; }
+    #requirements { overflow: hidden; padding-bottom: 0; }
+    /* 3タブ レスポンシブ */
+    @media (max-width: 900px) {
+      .jobs__tabs { width: 100%; }
+      .tab-btn    { flex: 1; padding: 13px 10px; font-size: 13px; text-align: center; }
+      .req__btns  { flex-wrap: wrap; justify-content: center; }
+      .req__toggle { min-width: 180px; flex: 1; }
+    }
+    @media (max-width: 640px) {
+      .jobs__tabs         { flex-direction: column; }
+      .tab-btn + .tab-btn { border-left: none; border-top: 1px solid #e0e0e0; }
+      .req__toggle        { min-width: 0; }
+      .req__body          { padding-top: 36px; padding-bottom: 60px; }
+    }
+    /* ==========================================
+       スマホ専用デザイン 総合ブラッシュアップ
+    ========================================== */
+    @media (max-width: 640px) {
+
+      /* ---- コンテナ余白 ---- */
+      .container { padding: 0 20px; }
+
+      /* ---- ヘッダー ---- */
+      .header__inner { padding: 0 18px; height: 60px; }
+
+      /* ---- ファーストビュー ---- */
+      .hero { min-height: 100svh; }
+      .hero__inner { padding: 80px 20px 56px; }
+      .hero__content {
+        padding: 26px 22px 30px;
+        border-left-width: 4px;
+        max-width: 100%;
+        background: rgba(255,255,255,.80);
+      }
+      .hero__badge { font-size: 11px; padding: 6px 14px; margin-bottom: 20px; gap: 7px; }
+      .hero__copy {
+        font-size: clamp(22px, 7.2vw, 30px);
+        line-height: 1.6;
+        margin-bottom: 16px;
+        letter-spacing: -.01em;
+      }
+      .hero__sub {
+        font-size: 13.5px;
+        line-height: 2.0;
+        margin-bottom: 28px;
+      }
+      .hero__sub br { display: none; }
+      .hero__actions { flex-direction: column; gap: 10px; }
+      .hero__actions .btn {
+        flex: none;
+        width: 100%;
+        justify-content: center;
+        min-height: 52px;
+        font-size: 14.5px;
+        padding: 14px 20px;
+      }
+      .hero__scroll { bottom: 20px; }
+
+      /* ---- セクション余白 ---- */
+      .section, .corp-section { padding: 68px 0; }
+      .section-hd { margin-bottom: 40px; }
+      .section-hd::after { width: 48px; height: 3px; margin-top: 14px; }
+      .h2 { font-size: clamp(24px, 7vw, 34px); letter-spacing: -.01em; }
+      .label { font-size: 10px; margin-bottom: 10px; }
+      .lead { font-size: 13.5px; line-height: 2.0; }
+
+      /* ---- お知らせ・新着 ---- */
+      .notice { padding: 10px 0; }
+      .notice__tag { font-size: 10px; padding: 3px 10px; }
+      .notice__item { font-size: 12px; }
+      .news__inner { gap: 10px; }
+      .news__list { gap: 6px; }
+      .news__item { font-size: 12px; }
+      .news__date { font-size: 11px; }
+
+      /* ---- メッセージ ---- */
+      .message__photo { aspect-ratio: 4/3; }
+      .message__text .msg-hook { font-size: 16px; padding: 10px 0 10px 16px; margin: 20px 0 22px; line-height: 1.75; }
+      .message__text p { font-size: 14px; line-height: 2.0; }
+      .message__signature { font-size: 15px; }
+
+      /* ---- 魅力セクション ---- */
+      .atmo-grid { grid-template-columns: 1fr; gap: 2px; }
+      .atmo-item__title { font-size: 24px; }
+      .atmo-item__desc { font-size: 14px; }
+
+      /* ---- コーポレート ---- */
+      .corp-intro { padding: 22px 18px; gap: 16px; }
+      .corp-intro__mark { font-size: 34px; }
+      .corp-intro__text { font-size: 14px; line-height: 2.0; }
+      .corp-card__body { padding: 20px 18px 26px; }
+      .corp-card__name { font-size: 18px; }
+      .corp-card__desc { font-size: 13.5px; line-height: 1.9; }
+
+      /* ---- 仕事内容タブ ---- */
+      .jobs__tabs { flex-direction: column; width: 100%; }
+      .tab-btn { font-size: 14px; padding: 14px 16px; text-align: center; min-height: 48px; }
+      .tab-btn + .tab-btn { border-left: none; border-top: 1px solid #e4e4e4; }
+
+      /* ---- 仕事内容カード ---- */
+      .job__photo { aspect-ratio: 4/3; }
+      .job__header-body { padding: 26px 20px 28px; }
+      .job__title { font-size: 26px; }
+      .job__desc { font-size: 14px; line-height: 2.0; margin-bottom: 20px; }
+      .job__highlights { grid-template-columns: 1fr 1fr; gap: 8px; background: transparent; }
+      .job__hl { padding: 18px 10px; border: 1px solid var(--border); }
+      .job__hl-val { font-size: 17px; }
+      .job__hl-lbl { font-size: 10.5px; margin-top: 6px; }
+      .job__duties { padding: 26px 18px; }
+      .job__duties-h { font-size: 17px; margin-bottom: 18px; padding-bottom: 12px; }
+      .job__duties-g { gap: 12px; }
+      .job__duty { font-size: 14px; line-height: 1.75; }
+
+      /* ---- 職種タブ：写真 object-position スマホ補正 ---- */
+      #jobs-dr .job__photo img { object-position: 36% 15%; }
+      #jobs-dh .job__photo img { object-position: center 20%; }
+      #jobs-ra .job__photo img { object-position: center 15%; }
+      #jobs-ss .job__photo img { object-position: center 25%; }
+
+      /* ---- 募集要項 ---- */
+      .req__body { padding-top: 36px; padding-bottom: 56px; }
+      .req__btns { flex-direction: column; gap: 8px; width: 100%; }
+      .req__toggle {
+        width: 100%; min-width: 0 !important;
+        padding: 15px 16px; font-size: 14px;
+        min-height: 50px; text-align: center;
+      }
+      .req__panel { margin-top: 28px; }
+      .req-clinic-hd { grid-template-columns: 1fr 1fr; }
+      .req-clinic-hd__item { padding: 14px 10px; }
+      .req-clinic-hd__num { font-size: 10px; }
+      .req-clinic-hd__name { font-size: 14px; }
+      .req-clinic-common { font-size: 12px; padding: 10px 0; }
+      .req__panel .req__table th { width: 84px; padding: 13px 10px; font-size: 12px; line-height: 1.65; }
+      .req__panel .req__table td { padding: 13px 12px; font-size: 13.5px; line-height: 2.05; }
+      .req__note { padding: 13px 14px; font-size: 12.5px; line-height: 1.85; }
+      .req-visit { padding: 32px 18px; }
+      .req-visit__title { font-size: 18px; }
+      .req-visit__points { flex-direction: column; gap: 10px; align-items: flex-start; }
+      .req-visit__point { font-size: 14px; }
+      .req-visit .btn { width: 100%; max-width: none; min-height: 52px; justify-content: center; }
+
+      /* ---- CTA ---- */
+      .cta { padding: 68px 0; }
+      .cta__inner { padding: 36px 18px 40px; border-top-width: 4px; }
+      .cta__label { font-size: 10px; }
+      .cta__title { font-size: clamp(24px, 7vw, 34px); line-height: 1.55; margin-bottom: 18px; }
+      .cta__sub { font-size: 14px; line-height: 2.0; margin-bottom: 32px; }
+      .cta__actions { flex-direction: column; align-items: stretch; gap: 10px; margin-bottom: 32px; }
+      .cta__actions .btn { width: 100%; min-height: 54px; justify-content: center; font-size: 15px; }
+      .cta__clinics { flex-direction: column; gap: 20px; text-align: center; }
+      .cta__clinic { font-size: 14px; }
+      .cta__clinic strong { font-size: 16px; }
+
+      /* ---- Instagram ---- */
+      .insta { padding: 64px 0; }
+      .insta-grid { gap: 14px; }
+      .insta-card__caption { font-size: 12.5px; }
+      .insta__follow { margin-top: 36px; }
+      .insta-btn { padding: 14px 32px; font-size: 14px; width: 100%; justify-content: center; }
+
+      /* ---- フッター ---- */
+      .footer { padding: 52px 0 28px; }
+      .footer__top { gap: 32px; }
+      .footer__brand-name { font-size: 18px; margin-bottom: 12px; }
+      .footer__brand-sub { font-size: 13px; line-height: 2.0; }
+      .footer__clinic-name { font-size: 15px; }
+      .footer__clinic-info { font-size: 12.5px; }
+      .footer__bottom { font-size: 11px; gap: 10px; }
+      .footer__nav { gap: 16px; }
+      .footer__nav a { font-size: 11px; }
+
+      /* ---- 募集停止バナー ---- */
+      .ra-stopped-banner { padding: 12px 16px; gap: 10px; }
+      .ra-stopped-banner__text { font-size: 13px; line-height: 1.75; }
+      .recruit-stopped { padding: 28px 18px; }
+      .recruit-stopped__title { font-size: 18px; }
+      .recruit-stopped__desc { font-size: 13px; line-height: 1.85; }
+    }
+
+    /* ---- 極小スマホ補正（390px以下） ---- */
+    @media (max-width: 390px) {
+      .hero__copy { font-size: 20px; }
+      .hero__content { padding: 22px 16px 26px; }
+      .job__hl-val { font-size: 15px; }
+      .req__panel .req__table th { width: 74px; font-size: 11px; }
+      .req__panel .req__table td { font-size: 12.5px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ========== HEADER ========== -->
+<header class="header" id="header">
+  <div class="header__inner">
+    <a href="#top" class="header__logo">
+      <div class="header__logo-name">医療法人ワールデント</div>
+      <div class="header__logo-sub">WORLDENT RECRUIT</div>
+    </a>
+    <nav class="header__nav">
+      <a href="#message">メッセージ</a>
+      <a href="#jobs">仕事内容</a>
+      <a href="#requirements">募集要項</a>
+      <a href="https://forms.gle/gj7UFBNWZqy976Hs8" target="_blank" rel="noopener" class="header__visit">見学予約</a>
+    </nav>
+    <div class="header__burger" id="burger">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+</header>
+
+<nav class="mobile-nav" id="mobile-nav">
+  <a href="#message"      class="mnav-link">メッセージ</a>
+  <a href="#jobs"         class="mnav-link">仕事内容</a>
+  <a href="#requirements" class="mnav-link">募集要項</a>
+  <a href="https://forms.gle/gj7UFBNWZqy976Hs8" target="_blank" rel="noopener" class="btn btn--visit mnav-link" style="min-height:52px;justify-content:center;padding:15px 40px;">📅 見学予約フォームへ</a>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="top">
+  <div class="hero__slideshow" aria-hidden="true">
+    <div class="hero__slide" style="background-image:url('image/a2.jpg')"></div>
+    <div class="hero__slide" style="background-image:url('image/a1.jpg')"></div>
+    <div class="hero__slide" style="background-image:url('image/a3.jpg')"></div>
+  </div>
+  <div class="hero__overlay" aria-hidden="true"></div>
+  <div class="hero__inner">
+    <div class="hero__content">
+      <div class="hero__badge">
+        <span class="hero__badge-dot"></span>
+        歯科医師・歯科衛生士・医院運営アシスタント（受付・助手） 積極採用中
+      </div>
+      <h1 class="hero__copy">
+        その技術は、きっと<br>誰かの人生を変える。
+      </h1>
+      <p class="hero__sub">
+        目の前の患者さんと向き合う、その一つひとつの積み重ねが、やがて誰かの人生を変える力になる。<br>
+        ここで磨く技術と向き合い方は、きっとあなたの未来にもつながっていく。
+      </p>
+      <div class="hero__actions">
+        <a href="#jobs"    class="btn btn--primary">募集職種を見る</a>
+        <a href="#message" class="btn btn--outline">メッセージを読む</a>
+        <a href="https://forms.gle/gj7UFBNWZqy976Hs8" target="_blank" rel="noopener" class="btn btn--visit">見学予約はこちら</a>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="hero__scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== NEWS ========== -->
+<div class="news">
+  <div class="container">
+    <div class="news__inner">
+      <span class="news__tag">新着情報</span>
+      <div class="news__body">
+        <ul class="news__list" id="news-list"></ul>
+        <button class="news__more" id="news-more" onclick="showMoreNews()">もっと見る ▾</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== NOTICE BAR ========== -->
+<div class="notice">
+  <div class="container">
+    <div class="notice__inner">
+      <span class="notice__tag">採用情報</span>
+      <div class="notice__items">
+        <span class="notice__item"><span class="notice__dot"></span>【歯科医師】現在募集中 ▶ あつたの森歯科クリニック・あかつき台歯科医院</span>
+        <span class="notice__item"><span class="notice__dot"></span>【歯科衛生士】現在募集中 ▶ あつたの森歯科クリニック・あかつき台歯科医院</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ========== MESSAGE ========== -->
+<section class="section" id="message">
+  <div class="container">
+    <div class="message__inner">
+      <div class="message__photo reveal">
+        <img src="image/a18.jpg" alt="理事長" loading="lazy">
+      </div>
+      <div class="message__text reveal">
+        <div class="label">Message</div>
+        <h2 class="h2">メッセージ</h2>
+        <p class="msg-hook">
+          「なんとなく働ける職場」を探しているなら、<br>
+          うちじゃなくていいかもしれません。
+        </p>
+        <p>
+          困っている人は、世界中にいる。<br>
+          歯が痛くて眠れない人、笑えなくて自信をなくしている人、食べられなくて弱っている人。<br>
+          その人たちに手を差し伸べられるのが、私たちです。
+        </p>
+        <p>
+          私たちは地域の患者さんと真剣に向き合いながら、その先を見ています。<br>
+          ここで磨いた技術と、患者さんへの向き合い方は——<br>
+          必ず世界のどこかで、誰かを救う力になる。
+        </p>
+        <p class="message__signature">理事長　高田 朋太郎</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ワールデントで働く魅力 ========== -->
+<section class="section section--alt" id="atmosphere">
+  <div class="container">
+    <div class="section-hd text-center reveal">
+      <div class="label">Why Worldent</div>
+      <h2 class="h2">ワールデントで働く魅力</h2>
+      <p class="lead">ここで働いてよかった、と思える理由がここにあります</p>
+    </div>
+    <div class="atmo-grid reveal">
+      <!-- Pos1: ドクター治療写真 → 長く働ける（a14.jpg = 14.jpg） -->
+      <div class="atmo-item">
+        <img src="image/14.jpg" alt="ドクターの治療風景" loading="lazy">
+        <div class="atmo-item__text">
+          <div class="atmo-item__title">学べる環境</div>
+          <div class="atmo-item__desc">院内研修や外部セミナー補助があり、<br>学び続けられる職場です。</div>
+        </div>
+      </div>
+      <div class="atmo-item">
+        <img src="image/a4.jpg" alt="カウンセリング" loading="lazy">
+        <div class="atmo-item__text">
+          <div class="atmo-item__title">長く働ける</div>
+          <div class="atmo-item__desc">産休・育休の取得実績があり、<br>ライフスタイルに合わせた<br>キャリア形成ができます。</div>
+        </div>
+      </div>
+      <!-- Pos3: 衛生士TBI写真 → 成長できる（a6.jpg に入れ替え） -->
+      <div class="atmo-item">
+        <img src="image/a6.jpg" alt="ブラッシング指導" loading="lazy">
+        <div class="atmo-item__text">
+          <div class="atmo-item__title">成長できる</div>
+          <div class="atmo-item__desc">院内マニュアル完備。<br>ステップアップを安心して<br>目指せる環境です。</div>
+        </div>
+      </div>
+      <div class="atmo-item">
+        <img src="image/a10.JPG" alt="診療の様子" loading="lazy">
+        <div class="atmo-item__text">
+          <div class="atmo-item__title">プライベートも充実</div>
+          <div class="atmo-item__desc">有給休暇を活用しながら、<br>仕事も私生活も大切にできます。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ========== 医療法人ワールデント ========== -->
+<section class="corp-section" id="clinics">
+  <div class="container">
+    <div class="section-hd text-center reveal">
+      <div class="label">Medical Corporation</div>
+      <h2 class="h2">医療法人ワールデント</h2>
+      <p class="lead">地域医療に真剣に向き合いながら、<br>その先の未来まで見据えて挑戦を続けています。</p>
+    </div>
+    <div class="corp-intro reveal">
+      <div class="corp-intro__mark">WorldDent</div>
+      <p class="corp-intro__text">
+        医療法人ワールデントは「世界（World）」と「歯（Dent）」を組み合わせた名前が示すとおり、地域医療を超えた視野で歯科医療に取り組む法人です。<br><br>
+        あつたの森歯科クリニックとあかつき台歯科医院の2院において、予防を軸とした質の高い診療を提供しながら、ともに成長できるスタッフとの出会いを大切にしています。
+      </p>
+    </div>
+    <div class="corp-grid">
+      <div class="corp-card reveal">
+        <div class="corp-card__photo">
+          <img src="image/a20.jpeg" alt="あつたの森歯科クリニック 外観" loading="lazy"
+               style="object-position: 68% center; filter: brightness(1.10) contrast(1.04);">
+        </div>
+        <div class="corp-card__body">
+          <div class="corp-card__num">Clinic 01</div>
+          <h3 class="corp-card__name">あつたの森歯科クリニック</h3>
+          <p class="corp-card__desc">予防を軸に、患者さんと長く向き合う地域密着型クリニック。<br>スタッフ同士の距離も近く、安心して成長できる環境があります。</p>
+          <a href="https://atsutanomori.jp/" target="_blank" rel="noopener" class="corp-card__link">公式サイトを見る →</a>
+        </div>
+      </div>
+      <div class="corp-card reveal">
+        <div class="corp-card__photo akatsuki-photo">
+          <img src="image/25.jpg" alt="あかつき台歯科医院 外観" loading="lazy">
+        </div>
+        <div class="corp-card__body">
+          <div class="corp-card__num">Clinic 02</div>
+          <h3 class="corp-card__name">あかつき台歯科医院</h3>
+          <p class="corp-card__desc">口腔から全身の健康まで見据え、<br>患者さん一人ひとりと丁寧に向き合っています。</p>
+          <a href="https://www.e-breath.jp/" target="_blank" rel="noopener" class="corp-card__link">公式サイトを見る →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== JOBS ========== -->
+<section class="section" id="jobs">
+  <div class="container">
+    <div class="section-hd text-center reveal">
+      <div class="label">Job Description</div>
+      <h2 class="h2">仕事内容</h2>
+      <p class="lead">職種ごとの詳しい業務内容をご紹介します。</p>
+    </div>
+    <div class="jobs__tabs reveal">
+      <button class="tab-btn tab-dr active" onclick="switchTab('jobs','dr',this)">歯科医師</button>
+      <button class="tab-btn tab-dh"        onclick="switchTab('jobs','dh',this)">歯科衛生士</button>
+      <button class="tab-btn tab-ra"        onclick="switchTab('jobs','ra',this)">受付・歯科助手</button>
+      <button class="tab-btn tab-ss"        onclick="switchTab('jobs','ss',this)">医院運営アシスタント（受付・助手）</button>
+    </div>
+
+    <div class="tab-panel active" id="jobs-dr">
+      <div class="job__header">
+        <div class="job__photo">
+          <img src="image/a13.jpg" alt="歯科医師の診療風景" loading="lazy"
+               style="object-position: 35% 20%; transform: scale(1.18); filter: brightness(1.10) contrast(0.94) saturate(0.88);">
+        </div>
+        <div class="job__header-body">
+          <div class="label">Dentist</div>
+          <h3 class="job__title">歯科医師</h3>
+          <p class="job__desc">一般歯科から予防歯科まで幅広い診療をお任せします。難しいケースは院長・先輩医師と連携しながら対応するので、経験・スキルに応じてペースよく慣れていただけます。</p>
+          <div class="job__highlights">
+            <div class="job__hl"><div class="job__hl-val">45万円〜</div><div class="job__hl-lbl">経歴・キャリアに応じて昇給</div></div>
+            <div class="job__hl"><div class="job__hl-val">週休2日<br>祝日振替なし</div><div class="job__hl-lbl">週休3日も選択可能</div></div>
+            <div class="job__hl"><div class="job__hl-val">成長環境<br>◎</div><div class="job__hl-lbl">教育・マニュアル完備</div></div>
+            <div class="job__hl"><div class="job__hl-val">キャリア支援<br>◎</div><div class="job__hl-lbl">開業・分院長実績あり</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="job__duties">
+        <h4 class="job__duties-h">主な業務内容</h4>
+        <div class="job__duties-g">
+          <div class="job__duty"><span class="job__duty-ico">✓</span>一般歯科診療（むし歯・歯周病治療）</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>小児歯科・矯正相談</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>予防歯科・メンテナンス指導</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>補綴・審美治療</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>インプラント（経験者優遇）</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>外科処置・抜歯</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>カルテ記録・患者説明</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>スタッフへの技術指導</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="jobs-dh">
+      <div class="job__header">
+        <div class="job__photo">
+          <img src="image/a5.jpg" alt="歯科衛生士の業務風景" loading="lazy"
+               style="object-position: 35% 30%; transform: scale(1.18); filter: brightness(1.14) saturate(0.78) contrast(0.90);">
+        </div>
+        <div class="job__header-body">
+          <div class="label">Dental Hygienist</div>
+          <h3 class="job__title">歯科衛生士</h3>
+          <p class="job__desc">予防処置を中心に、患者さんのお口の健康を長期的にサポートする仕事です。スタッフ同士で支え合うチーム医療を大切にしながら、患者さんとの信頼関係をしっかり築いていける環境です。一人で抱え込まず、安心して長く働き続けられます。</p>
+          <div class="job__highlights">
+            <div class="job__hl"><div class="job__hl-val">月給<br>28万円〜</div><div class="job__hl-lbl">基本給＋諸手当</div></div>
+            <div class="job__hl"><div class="job__hl-val">週休2日<br>祝日振替なし</div><div class="job__hl-lbl">週休3日も選択可能</div></div>
+            <div class="job__hl"><div class="job__hl-val">年休<br>120日以上</div><div class="job__hl-lbl">夏季・冬季あり</div></div>
+            <div class="job__hl"><div class="job__hl-val">産休・育休<br>◎</div><div class="job__hl-lbl">長く安心して働ける環境</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="job__duties">
+        <h4 class="job__duties-h">主な業務内容</h4>
+        <div class="job__duties-g">
+          <div class="job__duty"><span class="job__duty-ico">✓</span>予防処置（PMTC・SRP）</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>保健指導・ブラッシング指導（TBI）</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>診療補助</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>担当患者のリコール管理</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>予防プログラムの立案・管理</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>カルテ記録・患者データ管理</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="jobs-ra">
+      <div class="ra-stopped-banner">
+        <span class="ra-stopped-banner__badge">現在募集停止中</span>
+        <span class="ra-stopped-banner__text">受付・歯科助手の募集は現在行っておりません。募集再開時はページ上部の新着情報にてお知らせします。</span>
+      </div>
+      <div class="job__header">
+        <div class="job__photo">
+          <img src="image/24.JPG" alt="受付・歯科助手の業務風景" loading="lazy"
+               style="object-position: 28% 35%; transform: scale(1.18); filter: brightness(1.08) saturate(0.85) contrast(0.95);">
+        </div>
+        <div class="job__header-body">
+          <div class="label">Receptionist / Dental Assistant</div>
+          <h3 class="job__title">受付・歯科助手</h3>
+          <p class="job__desc">院内の「顔」として患者さんを笑顔でお迎えし、診療がスムーズに進むようサポートします。電話対応・受付・会計・診療補助など、患者さんの来院から帰宅まで幅広く関わる、やりがいのある仕事です。歯科経験は不問です。</p>
+          <div class="job__highlights" style="opacity:.5;">
+            <div class="job__hl"><div class="job__hl-val">給与</div><div class="job__hl-lbl">次回募集時に掲載</div></div>
+            <div class="job__hl"><div class="job__hl-val">勤務形態</div><div class="job__hl-lbl">次回募集時に掲載</div></div>
+            <div class="job__hl"><div class="job__hl-val">休日</div><div class="job__hl-lbl">次回募集時に掲載</div></div>
+            <div class="job__hl"><div class="job__hl-val">資格</div><div class="job__hl-lbl">不問・未経験歓迎</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="job__duties">
+        <h4 class="job__duties-h">主な業務内容</h4>
+        <div class="job__duties-g">
+          <div class="job__duty"><span class="job__duty-ico">✓</span>受付・患者さんのご案内・接遇</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>電話対応・予約管理</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>会計・レセプト補助</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>診療補助（器具の準備・片付け等）</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>院内消毒・器具洗浄補助</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>患者データ管理・書類作成補助</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>SNSを通じた医院情報の発信</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>院内イベントや季節行事の企画・運営</div>
+        </div>
+      </div>
+      <div class="recruit-stopped">
+        <div class="recruit-stopped__icon">🔔</div>
+        <h4 class="recruit-stopped__title">現在は募集しておりません</h4>
+        <p class="recruit-stopped__desc">
+          受付・歯科助手の募集再開は、ページ上部の「新着情報」にてお知らせします。<br>
+          ご興味をお持ちの方は、お気軽にお問い合わせください。
+        </p>
+      </div>
+    </div>
+
+    <div class="tab-panel" id="jobs-ss">
+      <div class="recruit-stopped" style="border-color:var(--ss-mid);background:var(--ss-bg);margin:0 0 32px;">
+        <div class="recruit-stopped__icon">🔔</div>
+        <h4 class="recruit-stopped__title" style="color:var(--ss-dark);">現在は募集しておりません</h4>
+        <p class="recruit-stopped__desc" style="color:var(--text-mid);">
+          医院運営アシスタント（受付・助手）は現在募集しておりません。<br>
+          募集再開時はページ上部の「新着情報」にてお知らせします。
+        </p>
+      </div>
+      <div class="job__header">
+        <div class="job__photo">
+          <img src="image/27.jpg" alt="医院運営アシスタント（受付・助手）の業務風景" loading="lazy"
+               style="object-position: 30% 30%; transform: scale(1.18); filter: brightness(1.08) saturate(0.88) contrast(0.94);">
+        </div>
+        <div class="job__header-body">
+          <div class="label">Clinic Assistant (Reception / Assistant)</div>
+          <h3 class="job__title">医院運営アシスタント（受付・助手）</h3>
+          <p class="job__desc">私たちが募集しているのは、「医院を一緒につくる仲間」です。AIを活用した医院づくり、SNS発信・採用広報、院内イベントの企画、業務改善・仕組み化、デザインや広報企画など、「より良い医院をつくるための活動」がこの職種の中心です。</p>
+          <div class="job__highlights">
+            <div class="job__hl"><div class="job__hl-val">週休2日<br>日祝休み</div><div class="job__hl-lbl">振替出勤なし</div></div>
+            <div class="job__hl"><div class="job__hl-val">賞与年2回<br>＋特別賞与</div><div class="job__hl-lbl">実績による</div></div>
+            <div class="job__hl"><div class="job__hl-val">未経験<br>歓迎</div><div class="job__hl-lbl">資格・経験一切不問</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="job__duties">
+        <h4 class="job__duties-h">主な業務内容</h4>
+        <div class="job__duties-g">
+          <div class="job__duty"><span class="job__duty-ico">✓</span>受付・患者さんのご案内・接遇</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>電話対応・予約管理</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>会計・レセプト</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>診療アシスタント</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>簡単な事務作業</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>SNS発信サポート</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>院内イベント企画サポート</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>AI活用・業務効率化サポート</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>HP・資料作成サポート</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>広報・デザイン企画サポート</div>
+        </div>
+      </div>
+      <div class="job__reason-box">
+        <h4 class="job__reason-box-h">まずは現場を知ることから</h4>
+        <p class="job__reason-box-sub">
+          そのため、まずは受付・歯科助手業務を通じて、患者さんとの関わり方や診療の流れ、医院運営の基礎を学んでいただきます。現場を理解することは、より良い仕組みや企画を生み出すために欠かせない土台だからです。<br><br>
+          現場経験を積みながら、採用・広報・企画・業務改善・マネジメントサポートなど、医院づくりに関わるさまざまな業務に携わっていただきます。
+        </p>
+      </div>
+      <div class="job__reason-box">
+        <h4 class="job__reason-box-h">こんな方を歓迎します</h4>
+        <p class="job__reason-box-sub">
+          歯科経験は問いません。<br><br>
+          「人が働きやすい環境をつくりたい」<br>
+          「新しい仕組みやアイデアを形にしたい」<br>
+          「組織づくりや運営に興味がある」<br><br>
+          そんな方を歓迎します。
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ========== REQUIREMENTS ========== -->
+<section class="section section--mint" id="requirements">
+  <div class="container">
+    <div class="section-hd text-center reveal">
+      <div class="label">Requirements</div>
+      <h2 class="h2">募集要項</h2>
+      <p class="lead">詳しくはお気軽にお問い合わせください。</p>
+    </div>
+
+    <div class="req__body">
+    <div class="req__btns reveal">
+      <button class="req__toggle toggle-dr active" onclick="toggleReq(this,'dr')">歯科医師</button>
+      <button class="req__toggle toggle-dh"        onclick="toggleReq(this,'dh')">歯科衛生士</button>
+      <button class="req__toggle toggle-ra"        onclick="toggleReq(this,'ra')">受付・歯科助手</button>
+      <button class="req__toggle toggle-ss"        onclick="toggleReq(this,'ss')">医院運営アシスタント（受付・助手）</button>
+    </div>
+
+    <!-- 歯科医師 -->
+    <div class="req__panel active" id="req-dr">
+      <!-- 勤務地 -->
+      <div class="req-clinic-hd">
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">Clinic 01</div>
+          <div class="req-clinic-hd__name">あつたの森歯科クリニック</div>
+        </div>
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">Clinic 02</div>
+          <div class="req-clinic-hd__name">あかつき台歯科医院</div>
+        </div>
+      </div>
+      <p class="req-clinic-common">希望・適性を考慮して配属いたします</p>
+      <table class="req__table">
+        <tr>
+          <th>職種</th>
+          <td>歯科医師（正社員）</td>
+        </tr>
+        <tr>
+          <th>給与</th>
+          <td>
+            研修後1年目：<strong>450,000円〜</strong><br>
+            研修後3年目：<strong>550,000円〜</strong><br>
+            研修後5年目：<strong>620,000円〜</strong><br>
+            ※経験・スキルにより優遇あり<br>
+            ※給与は経験・能力・前職給与を考慮の上決定します。
+          </td>
+        </tr>
+        <tr>
+          <th>勤務時間</th>
+          <td>
+            <strong>あつたの森歯科クリニック</strong><br>
+            &emsp;9:30〜18:30（休憩 90分）<br>
+            <br>
+            <strong>あかつき台歯科医院</strong><br>
+            &emsp;9:00〜18:00（休憩 90分）
+          </td>
+        </tr>
+        <tr>
+          <th>休日</th>
+          <td>
+            <strong>あつたの森歯科クリニック</strong><br>
+            &emsp;完全週休2日制（日＋他1日・祝）<br>
+            <br>
+            <strong>あかつき台歯科医院</strong><br>
+            &emsp;完全週休2日制（水・日・祝）<br>
+            <br>
+            ・祝日振替出勤なし<br>
+            ・週休3日制も相談可
+          </td>
+        </tr>
+        <tr>
+          <th>休暇</th>
+          <td>
+            ・夏季休暇（5日）<br>
+            ・冬季休暇（7日程度）<br>
+            ・GW<br>
+            ・産前産後休暇・育児休暇（取得実績あり）
+          </td>
+        </tr>
+        <tr>
+          <th>社会保険</th>
+          <td>健康保険・厚生年金・雇用保険・労災保険（完備）</td>
+        </tr>
+        <tr>
+          <th>サポート体制</th>
+          <td>
+            ・新人ドクター育成実績あり<br>
+            ・診療マニュアル・教育体制完備<br>
+            ・開業・キャリアアップ支援あり<br>
+            ・育児短時間勤務制度あり
+          </td>
+        </tr>
+        <tr>
+          <th>応募資格</th>
+          <td>歯科医師免許取得者（経験不問・新卒歓迎）</td>
+        </tr>
+        <tr>
+          <th>採用の流れ</th>
+          <td>見学（履歴書不要）→ 面接 → 内定</td>
+        </tr>
+      </table>
+      <div class="req__note">✦ 給与はキャリアモデル例です。経験・スキル等を考慮し、面接の上決定します。</div>
+    </div>
+
+    <!-- 歯科衛生士（詳細版） -->
+    <div class="req__panel" id="req-dh">
+      <!-- 勤務地 -->
+      <div class="req-clinic-hd">
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">勤務地 ①</div>
+          <div class="req-clinic-hd__name">あつたの森歯科クリニック</div>
+        </div>
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">勤務地 ②</div>
+          <div class="req-clinic-hd__name">あかつき台歯科医院</div>
+        </div>
+      </div>
+      <p class="req-clinic-common">希望・適性を考慮して配属いたします（以下の条件は両院共通）</p>
+      <table class="req__table">
+        <tr>
+          <th>雇用形態</th>
+          <td>正社員</td>
+        </tr>
+        <tr>
+          <th>給与</th>
+          <td>
+            月給 <strong>280,000円</strong><br>
+            （基本給 234,000円 ＋ 諸手当 46,000円）<br>
+            <br>
+            ・試用期間（3〜6ヶ月）：月給 271,600円<br>
+            ・固定残業代 13時間分（26,000円）含む<br>
+            ・超過分は別途支給
+          </td>
+        </tr>
+        <tr>
+          <th>交通費</th>
+          <td>月額上限 20,000円</td>
+        </tr>
+        <tr>
+          <th>勤務時間</th>
+          <td>
+            <strong>あつたの森歯科クリニック</strong><br>
+            &emsp;9:00〜18:30（休憩 90分）<br>
+            <br>
+            <strong>あかつき台歯科医院</strong><br>
+            &emsp;8:30〜18:00（休憩 90分）
+          </td>
+        </tr>
+        <tr>
+          <th>残業</th>
+          <td>あり（固定残業代含む／超過分別途支給）</td>
+        </tr>
+        <tr>
+          <th>休日</th>
+          <td>
+            <strong>あつたの森歯科クリニック</strong><br>
+            &emsp;完全週休2日制（日＋他1日・祝）<br>
+            <br>
+            <strong>あかつき台歯科医院</strong><br>
+            &emsp;完全週休2日制（水・日・祝）<br>
+            <br>
+            ・祝日振替出勤なし<br>
+            ・週休3日制も相談可
+          </td>
+        </tr>
+        <tr>
+          <th>休暇</th>
+          <td>
+            ・年間休日 120日以上<br>
+            ・夏季休暇（5日）<br>
+            ・冬季休暇（7日程度）<br>
+            ・GW<br>
+            ・産前産後休暇・育児休暇（取得実績あり）
+          </td>
+        </tr>
+        <tr>
+          <th>社会保険</th>
+          <td>健康保険・厚生年金・雇用保険・労災</td>
+        </tr>
+        <tr>
+          <th>昇給・賞与</th>
+          <td>
+            ・昇給：年1回<br>
+            ・賞与：年2回 ＋ 特別賞与（実績による）
+          </td>
+        </tr>
+        <tr>
+          <th>業務内容</th>
+          <td>予防処置・保健指導・診療補助</td>
+        </tr>
+        <tr>
+          <th>サポート体制</th>
+          <td>
+            ・診療マニュアル・教育体制完備<br>
+            ・メンター制度あり（先輩スタッフとペアで成長できる安心のサポート体制）<br>
+            ・育児短時間勤務制度あり
+          </td>
+        </tr>
+        <tr>
+          <th>応募資格</th>
+          <td>歯科衛生士資格取得予定者（新卒）または有資格者（経験者）</td>
+        </tr>
+        <tr>
+          <th>選考方法</th>
+          <td>面接</td>
+        </tr>
+        <tr>
+          <th>応募書類</th>
+          <td>履歴書</td>
+        </tr>
+        <tr>
+          <th>備考</th>
+          <td>
+            ・見学のみ歓迎（履歴書不要／見学時面接なし）<br>
+            ・予防歯科・歯周病治療に注力<br>
+            ・保険診療にも注力
+          </td>
+        </tr>
+      </table>
+      <div class="req__note">✦ 子育て中の方・ブランクのある方も安心してご応募ください。パート・時短勤務のご相談もお気軽に。</div>
+    </div>
+
+    <!-- 受付・歯科助手 -->
+    <div class="req__panel" id="req-ra">
+      <div class="recruit-stopped" style="border-color:var(--ra-mid);background:var(--ra-bg);margin-top:40px;">
+        <div class="recruit-stopped__icon">⚠️</div>
+        <h4 class="recruit-stopped__title" style="color:var(--ra-dark);">現在は募集しておりません</h4>
+        <p class="recruit-stopped__desc" style="color:var(--text-mid);">
+          受付・歯科助手の募集は現在停止しています。<br>
+          募集再開時はページ上部の「新着情報」にてご案内します。
+        </p>
+      </div>
+      <div class="req-clinic-hd">
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">Clinic 01</div>
+          <div class="req-clinic-hd__name">あつたの森歯科クリニック</div>
+        </div>
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">Clinic 02</div>
+          <div class="req-clinic-hd__name">あかつき台歯科医院</div>
+        </div>
+      </div>
+      <p class="req-clinic-common">下記は次回募集時の参考情報です（詳細は変更となる場合があります）</p>
+      <table class="req__table">
+        <tr>
+          <th>雇用形態</th>
+          <td>正社員 / パート（次回募集時に確定）</td>
+        </tr>
+        <tr>
+          <th>給与</th>
+          <td>次回募集時に掲載予定</td>
+        </tr>
+        <tr>
+          <th>交通費</th>
+          <td>月額上限あり（次回募集時に掲載予定）</td>
+        </tr>
+        <tr>
+          <th>勤務時間</th>
+          <td>次回募集時に掲載予定</td>
+        </tr>
+        <tr>
+          <th>休日</th>
+          <td>次回募集時に掲載予定</td>
+        </tr>
+        <tr>
+          <th>休暇</th>
+          <td>
+            ・夏季休暇・冬季休暇あり<br>
+            ・産前産後休暇・育児休暇（取得実績あり）
+          </td>
+        </tr>
+        <tr>
+          <th>社会保険</th>
+          <td>健康保険・厚生年金・雇用保険・労災保険（完備）</td>
+        </tr>
+        <tr>
+          <th>昇給・賞与</th>
+          <td>次回募集時に掲載予定</td>
+        </tr>
+        <tr>
+          <th>業務内容</th>
+          <td>受付・接遇、電話対応、会計・レセプト補助、診療補助、SNS発信、イベント企画など</td>
+        </tr>
+        <tr>
+          <th>サポート体制</th>
+          <td>
+            ・診療マニュアル・教育体制完備<br>
+            ・育児短時間勤務制度あり
+          </td>
+        </tr>
+        <tr>
+          <th>応募資格</th>
+          <td>歯科経験不問・接客・サービス経験者歓迎</td>
+        </tr>
+        <tr>
+          <th>採用の流れ</th>
+          <td>見学（履歴書不要）→ 面接 → 内定</td>
+        </tr>
+      </table>
+      <div class="req__note">✦ 受付・歯科助手の募集再開時は「新着情報」にてお知らせします。ご興味のある方はお気軽にお問い合わせください。</div>
+    </div>
+
+    <!-- 医院運営アシスタント（受付・助手） -->
+    <div class="req__panel" id="req-ss">
+      <div class="recruit-stopped" style="border-color:var(--ss-mid);background:var(--ss-bg);margin-top:0;margin-bottom:32px;">
+        <div class="recruit-stopped__icon">🔔</div>
+        <h4 class="recruit-stopped__title" style="color:var(--ss-dark);">現在は募集しておりません</h4>
+        <p class="recruit-stopped__desc" style="color:var(--text-mid);">
+          医院運営アシスタント（受付・助手）は現在募集しておりません。<br>
+          下記は職種紹介としての参考情報です。給与・条件の詳細は募集再開時にあわせてお知らせします。
+        </p>
+      </div>
+      <div class="req-clinic-hd">
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">勤務地 ①</div>
+          <div class="req-clinic-hd__name">あつたの森歯科クリニック</div>
+        </div>
+        <div class="req-clinic-hd__item">
+          <div class="req-clinic-hd__num">勤務地 ②</div>
+          <div class="req-clinic-hd__name">あかつき台歯科医院</div>
+        </div>
+      </div>
+      <p class="req-clinic-common">下記は職種紹介としての参考情報です（詳細は募集再開時に掲載します）</p>
+      <!-- ▼ 給与セクション：給与確定後にこの行を追加して公開 -->
+      <!-- <tr><th>給与</th><td>月給 <strong>000,000円〜000,000円</strong><br>※確定次第更新</td></tr> -->
+      <!-- ▲ 給与セクションここまで -->
+      <table class="req__table">
+        <tr>
+          <th>雇用形態</th>
+          <td>正社員</td>
+        </tr>
+        <tr>
+          <th>勤務時間</th>
+          <td>9:30〜19:00（休憩 90分）</td>
+        </tr>
+        <tr>
+          <th>休日</th>
+          <td>
+            ・完全週休2日制（日曜・祝日）<br>
+            ・祝日振替出勤なし
+          </td>
+        </tr>
+        <tr>
+          <th>休暇</th>
+          <td>
+            ・GW<br>
+            ・夏季休暇（5日）<br>
+            ・年末年始休暇（7日）<br>
+            ・有給休暇あり<br>
+            ・産前産後休暇・育児休暇（取得実績あり）
+          </td>
+        </tr>
+        <tr>
+          <th>社会保険</th>
+          <td>健康保険・厚生年金・雇用保険・労災保険（完備）</td>
+        </tr>
+        <tr>
+          <th>待遇・福利厚生</th>
+          <td>
+            ・交通費支給<br>
+            ・食事補助あり<br>
+            ・産休育休実績あり
+          </td>
+        </tr>
+        <tr>
+          <th>勤務地</th>
+          <td>あつたの森歯科クリニック／あかつき台歯科医院（希望・適性を考慮の上、配属）</td>
+        </tr>
+        <tr>
+          <th>業務内容</th>
+          <td>受付・電話対応・予約管理・レセプト・診療アシスタント・SNS発信・イベント企画・AI活用サポートなど</td>
+        </tr>
+        <tr>
+          <th>応募資格</th>
+          <td>不問（未経験歓迎・歯科経験不問）</td>
+        </tr>
+      </table>
+      <div class="req__note">✦ 募集再開時は「新着情報」にてお知らせします。ご興味をお持ちの方はお気軽にお問い合わせください。</div>
+    </div>
+
+    <!-- 見学CTA -->
+    <div class="req-visit reveal">
+      <h3 class="req-visit__title">まずは見学からでも大歓迎です</h3>
+      <div class="req-visit__points">
+        <span class="req-visit__point">履歴書不要・見学のみOK</span>
+        <span class="req-visit__point">実際の雰囲気を見てからご検討ください</span>
+        <span class="req-visit__point">見学時に面接はありません</span>
+      </div>
+      <a href="https://forms.gle/gj7UFBNWZqy976Hs8" target="_blank" rel="noopener" class="btn btn--visit" style="padding:16px 44px;font-size:15px;">📅 見学予約フォームへ</a>
+    </div>
+    </div><!-- /.req__body -->
+  </div>
+</section>
+
+<!-- ========== INSTAGRAM ========== -->
+<section class="insta" id="instagram">
+  <div class="container">
+    <div class="section-hd text-center reveal">
+      <div class="label">Instagram</div>
+      <h2 class="h2">働く空気感を、少しだけ。</h2>
+      <p class="lead">日々の診療風景やスタッフの様子、採用情報を発信しています</p>
+    </div>
+
+    <div class="insta-grid">
+
+      <!-- Card 1 -->
+      <div class="insta-card reveal">
+        <div class="insta-card__header">
+          <div class="insta-card__avatar">
+            <div class="insta-card__avatar-inner">
+              <img src="image/a20.jpeg" alt="worldent">
+            </div>
+          </div>
+          <span class="insta-card__handle">worldent_recruit</span>
+        </div>
+        <div class="insta-card__img">
+          <img src="image/21.jpg" alt="スタッフの様子" loading="lazy">
+          <div class="insta-card__overlay">
+            <span class="insta-card__stat">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              48
+            </span>
+            <span class="insta-card__stat">
+              <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+              5
+            </span>
+          </div>
+        </div>
+        <div class="insta-card__body">
+          <p class="insta-card__caption">患者さんとの時間を大切にしています🌿 丁寧なコミュニケーションが、信頼につながると信じています。</p>
+          <p class="insta-card__tags">#ワールデント #歯科衛生士 #採用情報</p>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="insta-card reveal">
+        <div class="insta-card__header">
+          <div class="insta-card__avatar">
+            <div class="insta-card__avatar-inner">
+              <img src="image/a20.jpeg" alt="worldent">
+            </div>
+          </div>
+          <span class="insta-card__handle">worldent_recruit</span>
+        </div>
+        <div class="insta-card__img">
+          <img src="image/22.jpg" alt="予防処置の様子" loading="lazy">
+          <div class="insta-card__overlay">
+            <span class="insta-card__stat">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              62
+            </span>
+            <span class="insta-card__stat">
+              <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+              8
+            </span>
+          </div>
+        </div>
+        <div class="insta-card__body">
+          <p class="insta-card__caption">ブラッシング指導のひとコマ✨ 予防から始まる歯科医療を、毎日実践しています。</p>
+          <p class="insta-card__tags">#予防歯科 #TBI #歯科衛生士募集</p>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="insta-card reveal">
+        <div class="insta-card__header">
+          <div class="insta-card__avatar">
+            <div class="insta-card__avatar-inner">
+              <img src="image/a20.jpeg" alt="worldent">
+            </div>
+          </div>
+          <span class="insta-card__handle">worldent_recruit</span>
+        </div>
+        <div class="insta-card__img">
+          <img src="image/23.jpg" alt="診療の様子" loading="lazy">
+          <div class="insta-card__overlay">
+            <span class="insta-card__stat">
+              <svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+              71
+            </span>
+            <span class="insta-card__stat">
+              <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
+              11
+            </span>
+          </div>
+        </div>
+        <div class="insta-card__body">
+          <p class="insta-card__caption">一緒に働く仲間を募集しています🦷 見学だけでも大歓迎。まずは気軽にご連絡ください！</p>
+          <p class="insta-card__tags">#歯科医師募集 #名古屋 #あつたの森歯科</p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="insta__follow reveal">
+      <a href="https://www.instagram.com/iryohojin_worldent/" target="_blank" rel="noopener" class="insta-btn">
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        Instagramをフォローする
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CTA ========== -->
+<section class="cta" id="contact">
+  <div class="cta__bg">
+    <img src="image/14.jpg" alt="診療の様子" loading="lazy">
+    <div class="cta__bg-overlay"></div>
+  </div>
+  <div class="container cta__inner">
+    <div class="cta__label">Join Our Team</div>
+    <h2 class="cta__title">
+      「ここで働きたい」と思ったら、<br>
+      まず気軽に連絡してください。
+    </h2>
+    <p class="cta__sub">
+      見学だけでも大歓迎です。実際の雰囲気を感じてから判断していただいて構いません。<br>
+      不安なことがあれば、なんでも聞いてください。あなたのことを知りたいと思っています。
+    </p>
+    <div class="cta__actions">
+      <a href="https://forms.gle/gj7UFBNWZqy976Hs8" target="_blank" rel="noopener" class="btn btn--visit" style="padding:18px 44px;font-size:16px;">📅 見学予約フォームへ</a>
+    </div>
+    <hr class="cta__divider">
+    <div class="cta__clinics">
+      <div class="cta__clinic">
+        <strong>あつたの森歯科クリニック</strong>
+        名古屋市熱田区
+        <br><a href="https://atsutanomori.jp/" target="_blank" rel="noopener">公式サイトを見る →</a>
+      </div>
+      <div class="cta__clinic">
+        <strong>あかつき台歯科医院</strong>
+        三重県四日市市
+        <br><a href="https://www.e-breath.jp/" target="_blank" rel="noopener">公式サイトを見る →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__top">
+      <div>
+        <div class="footer__brand-name">医療法人ワールデント</div>
+        <p class="footer__brand-sub" style="margin-bottom:10px;font-size:14px;color:rgba(255,255,255,.72);letter-spacing:.04em;">
+          地域医療から、その先の未来へ。
+        </p>
+        <p class="footer__brand-sub">
+          目の前の患者さんに真剣に向き合いながら、<br>
+          ワールデントはこれからも挑戦を続けていきます。
+        </p>
+      </div>
+      <div>
+        <div class="footer__clinic-photo">
+          <img src="image/a20.jpeg" alt="あつたの森歯科クリニック 外観" loading="lazy"
+               style="object-position: 68% center;">
+        </div>
+        <div class="footer__clinic-name">あつたの森歯科クリニック</div>
+        <p class="footer__clinic-info">名古屋市熱田区<br>予防歯科を中心とした地域密着型クリニック</p>
+        <a href="https://atsutanomori.jp/" target="_blank" rel="noopener" class="footer__clinic-link">公式サイト →</a>
+      </div>
+      <div>
+        <div class="footer__clinic-photo akatsuki-photo">
+          <img src="image/25.jpg" alt="あかつき台歯科医院 外観" loading="lazy">
+        </div>
+        <div class="footer__clinic-name">あかつき台歯科医院</div>
+        <p class="footer__clinic-info">e-breathの理念を掲げ、<br>口腔から全身の健康を支える歯科医院</p>
+        <a href="https://www.e-breath.jp/" target="_blank" rel="noopener" class="footer__clinic-link">公式サイト →</a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2024 医療法人ワールデント. All rights reserved.</span>
+      <nav class="footer__nav">
+        <a href="#message">メッセージ</a>
+        <a href="#jobs">仕事内容</a>
+        <a href="#requirements">募集要項</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ============================================================
+  // 新着情報 — Google スプレッドシート連携（JSONP方式）
+  // スプレッドシートIDを変更するだけで切り替えられます
+  // スプレッドシートの共有設定：「リンクを知っている全員が閲覧可」
+  // 1行目のヘッダー：date / label / text / url
+  // ============================================================
+  const SPREADSHEET_ID = '1_iMmFiasW_hQYsZm9WNGsUtzVpq4XGp5bnTa9JitXVU';
+
+  const FALLBACK_NEWS = [
+    { date: '2026.05.19', label: 'NEW',  text: '医院運営アシスタント（受付・助手）の募集を開始しました', url: '' },
+    { date: '2026.04.30', label: '新設',  text: '採用ページを開設しました', url: '' },
+    { date: '2026.04.30', label: '更新',  text: '歯科医師の休日条件・休暇（冬季休暇追加）を更新しました', url: '' },
+    { date: '2026.04.30', label: '更新',  text: '歯科衛生士の応募資格を更新しました（新卒・経験者ともに歓迎）', url: '' },
+    { date: '2026.04.29', label: '新設',  text: '見学予約フォームを設置しました', url: '' },
+  ];
+
+  let _allNews = [];
+  let _newsExpanded = false;
+
+  /* 日付を YYYY.MM.DD に正規化 */
+  function _normDate(d) {
+    const m = String(d).match(/(\d{4})[.\/\-年](\d{1,2})[.\/\-月]?(\d{0,2})/);
+    if (m) return m[1] + '.' + m[2].padStart(2, '0') + (m[3] ? '.' + m[3].padStart(2, '0') : '');
+    return String(d);
+  }
+
+  /* 日付降順ソート */
+  function _sortNews(items) {
+    return items.slice().sort((a, b) => _normDate(b.date).localeCompare(_normDate(a.date)));
+  }
+
+  /* ラベル → バッジ CSS クラス */
+  function _badgeClass(label) {
+    const l = label.toUpperCase();
+    if (l === 'NEW') return 'news__badge--new';
+    if (['更新', 'UPDATE'].includes(l)) return 'news__badge--update';
+    if (['新設', '新規', 'ADDED'].includes(l)) return 'news__badge--added';
+    return '';
+  }
+
+  /* HTML エスケープ */
+  function _esc(s) {
+    return String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+  }
+
+  /* gviz セル値を安全に取り出す（日付型の自動変換に対応） */
+  function _cell(row, idx) {
+    if (idx < 0 || !row.c || row.c[idx] == null) return '';
+    const cell = row.c[idx];
+    if (!cell) return '';
+    const v = cell.v;
+    if (v == null) return '';
+    // gviz が返す日付型 "Date(YYYY,M,D)"（月は0始まり）→ YYYY.MM.DD に変換
+    const dm = String(v).match(/^Date\((\d+),(\d+),(\d+)\)$/);
+    if (dm) {
+      return dm[1] + '.' + String(Number(dm[2]) + 1).padStart(2, '0') + '.' + dm[3].padStart(2, '0');
+    }
+    // 書式付きテキスト（f）がある場合は補助的に使う
+    if (typeof cell.f === 'string' && cell.f.trim()) return cell.f.trim();
+    return String(v).trim();
+  }
+
+  /* ニュースリスト描画 */
+  function _renderNews(limit) {
+    const list = document.getElementById('news-list');
+    const btn  = document.getElementById('news-more');
+    if (!list) return;
+    list.innerHTML = _allNews.slice(0, limit).map(item => {
+      const badge = item.label
+        ? `<span class="news__badge ${_badgeClass(item.label)}">${_esc(item.label)}</span>`
+        : '';
+      const body = item.url
+        ? `${badge}<a href="${_esc(item.url)}" target="_blank" rel="noopener">${_esc(item.text)}</a>`
+        : `${badge}${_esc(item.text)}`;
+      return `<li class="news__item"><span class="news__date">${_esc(_normDate(item.date))}</span><span>${body}</span></li>`;
+    }).join('');
+    if (btn) btn.style.display = (_allNews.length > 3 && limit <= 3) ? '' : 'none';
+  }
+
+  /* 「もっと見る」クリック */
+  function showMoreNews() {
+    _newsExpanded = true;
+    _renderNews(10);
+  }
+
+  /* メイン：フォールバック即時表示 → gviz でシートを読み込んで差し替え */
+  function _loadNews() {
+    _allNews = _sortNews(FALLBACK_NEWS).slice(0, 10);
+    _renderNews(3);
+    if (!SPREADSHEET_ID) return;
+
+    let settled = false;
+
+    const timer = setTimeout(() => { settled = true; }, 8000);
+
+    /* gviz の標準コールバックを上書き（Google は常にこの関数を呼ぶ） */
+    window.google = window.google || {};
+    window.google.visualization = window.google.visualization || {};
+    window.google.visualization.Query = window.google.visualization.Query || {};
+    window.google.visualization.Query.setResponse = function(data) {
+      if (settled) return;
+      settled = true;
+      clearTimeout(timer);
+
+      if (!data || data.status === 'error' || !data.table) return;
+
+      try {
+        /* 列名マッチング → 見つからなければ A/B/C/D の列番号で代用 */
+        const cols = data.table.cols.map(c => c.label.trim().toLowerCase());
+        let di = cols.indexOf('date');
+        let li = cols.indexOf('label');
+        let ti = cols.indexOf('text');
+        let ui = cols.indexOf('url');
+        if (di < 0) di = 0;
+        if (li < 0) li = 1;
+        if (ti < 0) ti = 2;
+        if (ui < 0) ui = 3;
+
+        /* 1行目（ヘッダー行）はスキップ — gviz が rows に含める場合に対応 */
+        const allRows = data.table.rows || [];
+        const firstVal = _cell(allRows[0], di).toLowerCase();
+        const dataRows = firstVal === 'date' ? allRows.slice(1) : allRows;
+
+        const rows = dataRows.map(r => ({
+          date:  _cell(r, di),
+          label: _cell(r, li),
+          text:  _cell(r, ti),
+          url:   _cell(r, ui),
+        })).filter(r => r.date && r.text);
+
+        if (rows.length) {
+          _allNews = _sortNews(rows).slice(0, 10);
+          _renderNews(_newsExpanded ? 10 : 3);
+        }
+      } catch (e) {
+      }
+    };
+
+    /* script タグで gviz を読み込む（callback パラメータは不要） */
+    const s = document.createElement('script');
+    s.src = 'https://docs.google.com/spreadsheets/d/' + SPREADSHEET_ID
+           + '/gviz/tq?tqx=out:json&t=' + Date.now();
+    s.onerror = function() {
+      if (!settled) { settled = true; clearTimeout(timer); }
+    };
+    document.head.appendChild(s);
+  }
+
+  _loadNews();
+
+  // Header scroll
+  const hdr = document.getElementById('header');
+  window.addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  // Mobile menu
+  document.getElementById('burger').addEventListener('click', () => {
+    document.getElementById('mobile-nav').classList.toggle('open');
+  });
+  document.querySelectorAll('.mnav-link').forEach(el => {
+    el.addEventListener('click', () => document.getElementById('mobile-nav').classList.remove('open'));
+  });
+
+  // Job tab switcher
+  function switchTab(group, key, btn) {
+    document.querySelectorAll('#' + group + '-dr, #' + group + '-dh, #' + group + '-ra, #' + group + '-ss')
+      .forEach(p => p.classList.remove('active'));
+    document.getElementById(group + '-' + key).classList.add('active');
+    btn.closest('.jobs__tabs')
+      .querySelectorAll('.tab-btn')
+      .forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+  }
+
+  // Requirements toggle
+  const reqVisitColors = { dr: 'var(--dr-accent)', dh: 'var(--dh-accent)', ra: 'var(--ra-accent)', ss: 'var(--ss-accent)' };
+  function toggleReq(btn, key) {
+    document.querySelectorAll('.req__toggle').forEach(b => b.classList.remove('active'));
+    document.querySelectorAll('.req__panel').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById('req-' + key).classList.add('active');
+    const visit = document.querySelector('.req-visit');
+    if (visit) visit.style.borderTopColor = reqVisitColors[key] || '';
+  }
+
+  // Scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.10 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
