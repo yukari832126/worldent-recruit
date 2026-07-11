@@ -414,11 +414,9 @@
 
     /* 2. ヒーローコンテンツに白カード感 */
     .hero__content {
-      background: rgba(255,255,255,.72);
-      backdrop-filter: blur(8px);
+      background: rgba(255,255,255,.45);
+      backdrop-filter: blur(6px);
       padding: 44px 48px;
-      border-left: 5px solid var(--primary);
-      box-shadow: 0 18px 60px rgba(0,0,0,.08);
     }
 
     /* 3. セクション余白を広げる */
@@ -498,11 +496,9 @@
       font-weight: 700;
     }
     .cta__inner {
-      background: rgba(255,255,255,.78);
-      backdrop-filter: blur(8px);
+      background: rgba(255,255,255,.45);
+      backdrop-filter: blur(6px);
       padding: 64px 40px;
-      border-top: 5px solid var(--primary);
-      box-shadow: 0 24px 80px rgba(0,0,0,.10);
     }
 
     /* 9. スマホ対応 */
@@ -644,6 +640,8 @@
     .job__reason-g       { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
     .job__reason-item    { display: flex; align-items: flex-start; gap: 10px; font-size: 14px; color: var(--text-mid); line-height: 1.75; }
     .job__reason-ico     { width: 20px; height: 20px; display: flex; align-items: center; justify-content: center; font-size: 10px; color: #fff; flex-shrink: 0; margin-top: 3px; }
+    #jobs-ra .job__reason-box   { border-left-color: var(--ra-accent); }
+    #jobs-ra .job__reason-box-h { border-bottom-color: var(--ra-mid); color: var(--ra-dark); }
     #jobs-ss .job__reason-box   { border-left-color: var(--ss-accent); }
     #jobs-ss .job__reason-box-h { border-bottom-color: var(--ss-mid); color: var(--ss-dark); }
     #jobs-ss .job__reason-ico   { background: var(--ss-accent); }
@@ -898,7 +896,7 @@
 
       /* ---- CTA ---- */
       .cta { padding: 68px 0; }
-      .cta__inner { padding: 36px 18px 40px; border-top-width: 4px; }
+      .cta__inner { padding: 36px 18px 40px; }
       .cta__label { font-size: 10px; }
       .cta__title { font-size: clamp(24px, 7vw, 34px); line-height: 1.55; margin-bottom: 18px; }
       .cta__sub { font-size: 14px; line-height: 2.0; margin-bottom: 32px; }
@@ -1229,10 +1227,6 @@
     </div>
 
     <div class="tab-panel" id="jobs-ra">
-      <div class="ra-stopped-banner">
-        <span class="ra-stopped-banner__badge">現在募集停止中</span>
-        <span class="ra-stopped-banner__text">受付・歯科助手の募集は現在行っておりません。募集再開時はページ上部の新着情報にてお知らせします。</span>
-      </div>
       <div class="job__header">
         <div class="job__photo">
           <img src="image/24.JPG" alt="受付・歯科助手の業務風景" loading="lazy"
@@ -1240,20 +1234,20 @@
         </div>
         <div class="job__header-body">
           <div class="label">Receptionist / Dental Assistant</div>
-          <h3 class="job__title">受付・歯科助手</h3>
-          <p class="job__desc">院内の「顔」として患者さんを笑顔でお迎えし、診療がスムーズに進むようサポートします。電話対応・受付・会計・診療補助など、患者さんの来院から帰宅まで幅広く関わる、やりがいのある仕事です。歯科経験は不問です。</p>
-          <div class="job__highlights" style="opacity:.5;">
-            <div class="job__hl"><div class="job__hl-val">給与</div><div class="job__hl-lbl">次回募集時に掲載</div></div>
-            <div class="job__hl"><div class="job__hl-val">勤務形態</div><div class="job__hl-lbl">次回募集時に掲載</div></div>
-            <div class="job__hl"><div class="job__hl-val">休日</div><div class="job__hl-lbl">次回募集時に掲載</div></div>
-            <div class="job__hl"><div class="job__hl-val">資格</div><div class="job__hl-lbl">不問・未経験歓迎</div></div>
+          <h3 class="job__title">受付・歯科助手（正社員）</h3>
+          <p class="job__desc">患者さまに安心を届ける、医院の"顔"になりませんか？<br><br>患者さまが最初に出会うのは、受付スタッフです。笑顔でお迎えし、不安を安心へ変え、気持ちよくお帰りいただく。その一つひとつの対応が、医院の信頼につながっています。</p>
+          <div class="job__highlights">
+            <div class="job__hl"><div class="job__hl-val">月給<br>22万円〜</div><div class="job__hl-lbl">経験・能力考慮のうえ決定</div></div>
+            <div class="job__hl"><div class="job__hl-val">週休2日<br>祝日振替なし</div><div class="job__hl-lbl">完全週休2日制</div></div>
+            <div class="job__hl"><div class="job__hl-val">年休<br>120日以上</div><div class="job__hl-lbl">夏季・冬季あり</div></div>
+            <div class="job__hl"><div class="job__hl-val">産休・育休<br>◎</div><div class="job__hl-lbl">長く安心して働ける環境</div></div>
           </div>
         </div>
       </div>
       <div class="job__duties">
         <h4 class="job__duties-h">主な業務内容</h4>
         <div class="job__duties-g">
-          <div class="job__duty"><span class="job__duty-ico">✓</span>受付・患者さんのご案内・接遇</div>
+          <div class="job__duty"><span class="job__duty-ico">✓</span>受付・患者さまのご案内・接遇</div>
           <div class="job__duty"><span class="job__duty-ico">✓</span>電話対応・予約管理</div>
           <div class="job__duty"><span class="job__duty-ico">✓</span>会計・レセプト補助</div>
           <div class="job__duty"><span class="job__duty-ico">✓</span>診療補助（器具の準備・片付け等）</div>
@@ -1263,12 +1257,32 @@
           <div class="job__duty"><span class="job__duty-ico">✓</span>院内イベントや季節行事の企画・運営</div>
         </div>
       </div>
-      <div class="recruit-stopped">
-        <div class="recruit-stopped__icon">🔔</div>
-        <h4 class="recruit-stopped__title">現在は募集しておりません</h4>
-        <p class="recruit-stopped__desc">
-          受付・歯科助手の募集再開は、ページ上部の「新着情報」にてお知らせします。<br>
-          ご興味をお持ちの方は、お気軽にお問い合わせください。
+      <div class="job__reason-box">
+        <h4 class="job__reason-box-h">ワールデントで働く魅力</h4>
+        <p class="job__reason-box-sub">ライフステージが変わっても安心して働き続けられるよう、制度や環境を整えています。</p>
+        <div class="job__reason-g">
+          <div class="job__reason-item"><span class="job__reason-ico" style="background:var(--ra-accent);">✓</span>年間休日120日以上</div>
+          <div class="job__reason-item"><span class="job__reason-ico" style="background:var(--ra-accent);">✓</span>祝日振替出勤なし</div>
+          <div class="job__reason-item"><span class="job__reason-ico" style="background:var(--ra-accent);">✓</span>産前産後・育児休暇取得実績あり</div>
+          <div class="job__reason-item"><span class="job__reason-ico" style="background:var(--ra-accent);">✓</span>社会保険完備</div>
+          <div class="job__reason-item"><span class="job__reason-ico" style="background:var(--ra-accent);">✓</span>昇給 年1回</div>
+          <div class="job__reason-item"><span class="job__reason-ico" style="background:var(--ra-accent);">✓</span>賞与 年2回＋特別賞与（医院業績による）</div>
+        </div>
+      </div>
+      <div class="job__reason-box">
+        <h4 class="job__reason-box-h">キャリアアップ・評価制度</h4>
+        <p class="job__reason-box-sub">
+          ワールデントでは、評価制度を整え、一人ひとりの成長や挑戦、担う役割を正当に評価しています。<br><br>
+          年齢や勤続年数だけではなく、「できるようになったこと」「仲間や患者さまへの貢献」「新しいことへの挑戦」なども評価の対象です。<br><br>
+          受付・歯科助手として経験を積んだ先には、教育担当やリーダー、採用活動、広報、医院運営など、あなたの希望や適性に応じて活躍の幅を広げることができます。
+        </p>
+      </div>
+      <div class="job__reason-box">
+        <h4 class="job__reason-box-h">あなたとお会いできる日を楽しみにしています</h4>
+        <p class="job__reason-box-sub">
+          受付は、医院の「顔」であり、患者さまに安心を届ける大切な存在です。ワールデントでは、一人ひとりの可能性を信じ、成長を応援しています。<br><br>
+          患者さまから「ありがとう」と言われる喜び。仲間と支え合いながら成長する毎日。そして、自分自身が「この職場を選んでよかった」と思える未来。<br><br>
+          そんな未来を、私たちと一緒につくっていきませんか。
         </p>
       </div>
     </div>
@@ -1386,7 +1400,7 @@
           <th>勤務時間</th>
           <td>
             <strong>あつたの森歯科クリニック</strong><br>
-            &emsp;9:30〜18:30（休憩 90分）<br>
+            &emsp;9:30〜18:30（休憩 60分）<br>
             <br>
             <strong>あかつき台歯科医院</strong><br>
             &emsp;9:00〜18:00（休憩 90分）
@@ -1559,14 +1573,6 @@
 
     <!-- 受付・歯科助手 -->
     <div class="req__panel" id="req-ra">
-      <div class="recruit-stopped" style="border-color:var(--ra-mid);background:var(--ra-bg);margin-top:40px;">
-        <div class="recruit-stopped__icon">⚠️</div>
-        <h4 class="recruit-stopped__title" style="color:var(--ra-dark);">現在は募集しておりません</h4>
-        <p class="recruit-stopped__desc" style="color:var(--text-mid);">
-          受付・歯科助手の募集は現在停止しています。<br>
-          募集再開時はページ上部の「新着情報」にてご案内します。
-        </p>
-      </div>
       <div class="req-clinic-hd">
         <div class="req-clinic-hd__item">
           <div class="req-clinic-hd__num">Clinic 01</div>
@@ -1577,33 +1583,58 @@
           <div class="req-clinic-hd__name">あかつき台歯科医院</div>
         </div>
       </div>
-      <p class="req-clinic-common">下記は次回募集時の参考情報です（詳細は変更となる場合があります）</p>
+      <p class="req-clinic-common">希望・適性を考慮して配属いたします</p>
       <table class="req__table">
         <tr>
-          <th>雇用形態</th>
-          <td>正社員 / パート（次回募集時に確定）</td>
+          <th>職種</th>
+          <td>受付・歯科助手（正社員）</td>
         </tr>
         <tr>
           <th>給与</th>
-          <td>次回募集時に掲載予定</td>
+          <td>
+            月給 <strong>220,000円〜250,000円</strong><br>
+            ※経験・能力・前職給与を考慮のうえ決定します。<br>
+            ※昇給 年1回<br>
+            ※賞与 年2回＋特別賞与（医院業績による）
+          </td>
         </tr>
         <tr>
-          <th>交通費</th>
-          <td>月額上限あり（次回募集時に掲載予定）</td>
+          <th>待遇・福利厚生</th>
+          <td>
+            ・交通費支給（月額上限 20,000円）<br>
+            ・食事補助あり<br>
+            ・産休育休実績あり
+          </td>
         </tr>
         <tr>
           <th>勤務時間</th>
-          <td>次回募集時に掲載予定</td>
+          <td>
+            <strong>あつたの森歯科クリニック</strong><br>
+            &emsp;9:30〜19:00（休憩 90分）<br>
+            <br>
+            <strong>あかつき台歯科医院</strong><br>
+            &emsp;8:45〜18:30（休憩 90分）
+          </td>
         </tr>
         <tr>
           <th>休日</th>
-          <td>次回募集時に掲載予定</td>
+          <td>
+            <strong>あつたの森歯科クリニック</strong><br>
+            &emsp;完全週休2日制（日・祝・他1日）<br>
+            <br>
+            <strong>あかつき台歯科医院</strong><br>
+            &emsp;週休2.5日制（水・日・祝＋半日休み）<br>
+            ※祝日のある週は半日休みはありません。
+          </td>
         </tr>
         <tr>
           <th>休暇</th>
           <td>
-            ・夏季休暇・冬季休暇あり<br>
-            ・産前産後休暇・育児休暇（取得実績あり）
+            ・年間休日 120日以上<br>
+            ・夏季休暇（5日）<br>
+            ・冬季休暇（7日程度）<br>
+            ・GW休暇<br>
+            ・産前産後・育児休暇（取得実績あり）
           </td>
         </tr>
         <tr>
@@ -1612,29 +1643,35 @@
         </tr>
         <tr>
           <th>昇給・賞与</th>
-          <td>次回募集時に掲載予定</td>
+          <td>
+            ・昇給：年1回<br>
+            ・賞与：年2回 ＋ 特別賞与（医院業績による）
+          </td>
         </tr>
         <tr>
           <th>業務内容</th>
-          <td>受付・接遇、電話対応、会計・レセプト補助、診療補助、SNS発信、イベント企画など</td>
+          <td>受付・接遇、電話対応・予約管理、会計・レセプト補助、診療補助、院内消毒・器具洗浄補助、患者データ管理、SNS発信、イベント企画など</td>
         </tr>
         <tr>
           <th>サポート体制</th>
           <td>
-            ・診療マニュアル・教育体制完備<br>
+            ・教育マニュアル完備<br>
+            ・先輩スタッフによる丁寧なサポート<br>
             ・育児短時間勤務制度あり
           </td>
         </tr>
         <tr>
           <th>応募資格</th>
-          <td>歯科経験不問・接客・サービス経験者歓迎</td>
+          <td>歯科経験不問・接客・サービス経験者歓迎（未経験OK）</td>
         </tr>
         <tr>
           <th>採用の流れ</th>
-          <td>見学（履歴書不要）→ 面接 → 内定</td>
+          <td>
+            応募 → 書類選考（履歴書） → オンライン面談（仕事内容・医院説明） → 面接 → 内定
+          </td>
         </tr>
       </table>
-      <div class="req__note">✦ 受付・歯科助手の募集再開時は「新着情報」にてお知らせします。ご興味のある方はお気軽にお問い合わせください。</div>
+      <div class="req__note">✦ 未経験の方も安心してご応募ください。教育マニュアルと先輩スタッフがしっかりサポートします。</div>
     </div>
 
     <!-- 医院運営アシスタント（受付・助手） -->
@@ -1717,13 +1754,13 @@
 
     <!-- 見学CTA -->
     <div class="req-visit reveal">
-      <h3 class="req-visit__title">まずは見学からでも大歓迎です</h3>
-      <div class="req-visit__points">
+      <h3 class="req-visit__title" id="req-visit-title">まずは見学からでも大歓迎です</h3>
+      <div class="req-visit__points" id="req-visit-points">
         <span class="req-visit__point">履歴書不要・見学のみOK</span>
         <span class="req-visit__point">実際の雰囲気を見てからご検討ください</span>
         <span class="req-visit__point">見学時に面接はありません</span>
       </div>
-      <a href="https://forms.gle/gj7UFBNWZqy976Hs8" target="_blank" rel="noopener" class="btn btn--visit" style="padding:16px 44px;font-size:15px;">📅 見学予約フォームへ</a>
+      <a href="https://forms.gle/gj7UFBNWZqy976Hs8" target="_blank" rel="noopener" class="btn btn--visit" id="req-visit-btn" style="padding:16px 44px;font-size:15px;">📅 見学予約フォームへ</a>
     </div>
     </div><!-- /.req__body -->
   </div>
@@ -2094,6 +2131,20 @@
 
   // Requirements toggle
   const reqVisitColors = { dr: 'var(--dr-accent)', dh: 'var(--dh-accent)', ra: 'var(--ra-accent)', ss: 'var(--ss-accent)' };
+  const reqVisitDefault = {
+    title: 'まずは見学からでも大歓迎です',
+    points: ['履歴書不要・見学のみOK', '実際の雰囲気を見てからご検討ください', '見学時に面接はありません'],
+    formUrl: 'https://forms.gle/gj7UFBNWZqy976Hs8',
+    formLabel: '📅 見学予約フォームへ'
+  };
+  const reqVisitContent = {
+    ra: {
+      title: '応募はこちらから！',
+      points: ['履歴書をご用意のうえご応募ください', 'オンライン面談で仕事内容・医院についてご説明します', '面接を経て内定となります'],
+      formUrl: 'https://forms.gle/JTpGfcsD8aGTTrd5A',
+      formLabel: '📝 応募フォームへ'
+    }
+  };
   function toggleReq(btn, key) {
     document.querySelectorAll('.req__toggle').forEach(b => b.classList.remove('active'));
     document.querySelectorAll('.req__panel').forEach(p => p.classList.remove('active'));
@@ -2101,6 +2152,13 @@
     document.getElementById('req-' + key).classList.add('active');
     const visit = document.querySelector('.req-visit');
     if (visit) visit.style.borderTopColor = reqVisitColors[key] || '';
+    const content = reqVisitContent[key] || reqVisitDefault;
+    document.getElementById('req-visit-title').textContent = content.title;
+    document.getElementById('req-visit-points').innerHTML =
+      content.points.map(p => '<span class="req-visit__point">' + p + '</span>').join('');
+    const visitBtn = document.getElementById('req-visit-btn');
+    visitBtn.href = content.formUrl;
+    visitBtn.textContent = content.formLabel;
   }
 
   // Scroll reveal
